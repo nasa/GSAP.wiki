@@ -6,6 +6,13 @@
 
 * **[Battery Model](https://github.com/nasa/GSAP/wiki/Battery-Model)**
 
+#### Adding New Models
+New models are created with a new class that derives from either the Model class
+or the PrognosticsModel class. Models from the Model class implement only state
+and output equations. Models from the PrognosticsModel class implement also
+input equations (used to generate predicted inputs for a system being modeled)
+and a threshold equation (used to define events to be predicted, e.g., failure).
+
 ### Observers
 
 * **[Unscented Kalman Filter](https://github.com/nasa/GSAP/wiki/Unscented-Kalman-Filter-Observer)**
