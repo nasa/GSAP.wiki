@@ -2,7 +2,7 @@
 
 [[Getting Started]]
 
-**Prognosers**
+**[[Prognosers]]**
 * [[Model Based Prognoser]]
   * Models
      * [[Battery Model]]
