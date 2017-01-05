@@ -37,10 +37,26 @@ Introduces the features of GSAP to new users and provides guidance on how to use
 
 ### Communicators
 DESCRIPTION
+
+#### Adding New Communicators
+1. Copy EmptyCommunicator.cpp and EmptyCommunicator.h and rename to the name of your communicator
+2. Follow the instructions inside EmptyCommunicator.cpp to create your communicator
+
+#### Included Communicators
 * **[[Recorder Communicator]]**
 * **[[Playback Communicator]]**
 * **[[Random Communicator]]**
 
 ### Prognosers
 DESCRIPTION
+
+#### Adding new prognosers
+This is done for Prognosers that do not follow the modelBasedPrognoser pattern. If you are using the modelBasedPrognoser pattern, you do not need to create a new Prognoser. In that case you use the modelBasedPrognoser and add a new Model.
+
+If you are not using modelBasedPrognoser follow the following instructions to create a new Prognoser:
+
+1. Copy EmptyPrognoser.cpp and EmptyPrognoser.h and rename to the name of your prognoser
+2. Follow the instructions inside EmptyPrognoser.cpp to create your prognoser
+
+#### Included Prognosers
 * **[[Model Based Prognoser]]**
