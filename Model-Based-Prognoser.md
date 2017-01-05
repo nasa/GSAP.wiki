@@ -4,14 +4,14 @@
 
 ### Models
 
-* **[https://github.com/nasa/GSAP/wiki/Battery-Model Battery Model]**
+* **[Battery Model](https://github.com/nasa/GSAP/wiki/Battery-Model)**
 
 ### Observers
 
-* **[https://github.com/nasa/GSAP/wiki/Unscented-Kalman-Filter-Observer Unscented Kalman Filter Observer]**
+* **[Unscented Kalman Filter](https://github.com/nasa/GSAP/wiki/Unscented-Kalman-Filter-Observer)**
 
 ### Predictors
-* **[https://github.com/nasa/GSAP/wiki/Monte-Carlo-Predictor Monte Caro]**
+* **[Monte Caro](https://github.com/nasa/GSAP/wiki/Monte-Carlo-Predictor)**
 
 ## Use
 
