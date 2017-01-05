@@ -2,12 +2,12 @@
 
 [[Getting Started]]
 
-Prognosers
+**Prognosers**
 * [[Model Based Prognoser]]
 
-Communicators
+**Communicators**
 * [[Playback Communicator]]
 * [[Recorder Communicator]]
 * [[Random Communicator]]
 
-Examples
+**Examples**
