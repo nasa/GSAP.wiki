@@ -1,6 +1,8 @@
 [The Prognoser Library](#the-prognoser-library) 
 | [The Communicator Library](#the-communicator-library)
 | [The Support Library](#the-support-library)
+
+[The Model Library](#the-model-library)
 | [The Algorithm Library](#the-algorithm-library)
 
 ##What is GSAP?
@@ -79,6 +81,16 @@ The GSAP Support Library includes a number of generic tools useful for conductin
 * **Statistical Tools**
 * **Thread Safe Log**
 * **UData**
+
+***
+##The Model Library
+
+[comment]: # (CT: DESCRIPTION NEEDED)
+
+* **[Battery](Battery Model)** 
+
+### Adding new Models
+DESCRIPTION COMING SOON
 
 ***
 ##The Algorithm library
