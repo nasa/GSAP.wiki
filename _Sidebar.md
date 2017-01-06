@@ -2,15 +2,17 @@
 
 [[Getting Started]]
 
-**Prognosers**
+**Prognosers Library**
 * [[Model Based Prognoser]]
-  * Models
-     * [[Battery Model]]
-  * Observers
-     * [[Unscented Kalman Filter Observer]]
-     * [[Particle Filter Observer-COMING SOON]]
-  * Predictor
-     * [[Monte Carlo Predictor]]
+
+**Model Library**
+* [[Battery Model]]
+
+**Algorithm Library**
+* [[Unscented Kalman Filter Observer]]
+* **Particle Filter Observer-COMING SOON**
+* [[Monte Carlo Predictor]]
+* **Latin Hyper-Cube Predictor-COMING SOON**
 
 **Communicators**
 * [[Playback Communicator]]
