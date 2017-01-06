@@ -1,4 +1,10 @@
-## What is GSAP?
+Quick Links:
+  [The Prognoser Library](#the-prognoser-library) 
+| [The Communicator Library](#the-communicator-library)
+| [The Support Library](#the-support-library)
+| [The Algorithm Library](#the-algorithm-library)
+
+##What is GSAP?
 The Generic Software Architecture for Prognostics (GSAP) is a framework for
 applying prognostics. It makes applying prognostics easier by implementing many
 of the common elements across prognostic applications. The standard interface
@@ -31,24 +37,14 @@ system without any software changes.
 ## The Wiki
 This wiki aims to provide complete documentation and examples of how to use GSAP. This wiki is still very much a work in progress. If there is a section that you feel needs work, please open an issue describing what you would like to see.
 
-## Table of Contents
-### [[Getting Started]]
+## [[Getting Started]]
 Introduces the features of GSAP to new users and provides guidance on how to use the rest of this wiki.
 
-### Communicators
-DESCRIPTION
+***
 
-#### Adding New Communicators
-1. Copy EmptyCommunicator.cpp and EmptyCommunicator.h and rename to the name of your communicator
-2. Follow the instructions inside EmptyCommunicator.cpp to create your communicator
-
-#### Included Communicators
-* **[[Recorder Communicator]]**
-* **[[Playback Communicator]]**
-* **[[Random Communicator]]**
-
-### Prognosers
-DESCRIPTION
+##The Prognoser Library 
+The GSAP Prognoser Library is shipped with a few standard prognosers. These are listed below. Click on the prognoser name for more information.
+* **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
 #### Adding new prognosers
 This is done for Prognosers that do not follow the modelBasedPrognoser pattern. If you are using the modelBasedPrognoser pattern, you do not need to create a new Prognoser. In that case you use the modelBasedPrognoser and add a new Model.
@@ -58,5 +54,45 @@ If you are not using modelBasedPrognoser follow the following instructions to cr
 1. Copy EmptyPrognoser.cpp and EmptyPrognoser.h and rename to the name of your prognoser
 2. Follow the instructions inside EmptyPrognoser.cpp to create your prognoser
 
-#### Included Prognosers
-* **[[Model Based Prognoser]]**
+***
+##The Communicator Library
+The GSAP Communicator Library is shipped with a few standard communicators. These are listed below. Click on the communicator name for more information.
+* **[[Recorder Communicator]]** This communicator is used to record information to a comma-separated file
+* **[[Playback Communicator]]** This communicator is used to playback data from a delimited file
+* **[[Random Communicator]]** This communicator is used for testing. It sets the value of every sensor to a random number in a range specified by the user.
+
+#### Adding New Communicators
+To connect GSAP to your system you may need to create a new communicator. To create a new communicator do the following:
+
+1. Copy EmptyCommunicator.cpp and EmptyCommunicator.h and rename to the name of your communicator
+2. Follow the instructions inside EmptyCommunicator.cpp to create your communicator
+
+***
+##The Support Library
+The GSAP Support Library includes a number of generic tools useful for conducting prognostics. These include:
+
+[comment]: # (CT: We should add descriptions and separate pages for this)
+
+* **ConfigMap** 
+* **GaussianVariable**
+* **Matrix**
+* **ProgData**
+* **Statistical Tools**
+* **Thread Safe Log**
+* **UData**
+
+***
+##The Algorithm library
+The algorithm collection includes a number of prognostic algorithms. These can be utilized by prognosers to perform prognostics
+
+[comment]: # (CT: DESCRIPTION NEEDED)
+
+* **Observers:**
+   * **[Unscented Kalman Filter](Unscented Kalman Filter Observer)**
+   * **Particle Filter: COMING SOON**
+* **Predictors**
+   * **[Monte Carlo](Monte Carlo Predictor)**
+   * **Latin Hyper-Cube: COMING SOON**
+
+### Adding new Algorithms
+DESCRIPTION COMING SOON
