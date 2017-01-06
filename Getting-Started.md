@@ -1,7 +1,7 @@
 INTRO 
 
 ## Requirements
-Cmake (LINK)
+Cmake (https://cmake.org)
 
 ## Compiling
 Compile using the cmake list included and the cmake tool (https://cmake.org)
