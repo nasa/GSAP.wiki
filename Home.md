@@ -1,8 +1,7 @@
 [The Prognoser Library](#the-prognoser-library) 
 | [The Communicator Library](#the-communicator-library)
-| [The Support Library](#the-support-library)
-
-[The Model Library](#the-model-library)
+| [The Support Library](#the-support-library) 
+| [The Model Library](#the-model-library)
 | [The Algorithm Library](#the-algorithm-library)
 
 ##What is GSAP?
