@@ -1,5 +1,3 @@
-# Monte Carlo Predictor
-
 ## Description
 
 ## Use
