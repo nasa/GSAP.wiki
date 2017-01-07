@@ -1,5 +1,3 @@
-# Playback Communicator
-
 ## Description
 This communicator is used to read data from a delimited file. The file must include a header row with the names of each value.
 
