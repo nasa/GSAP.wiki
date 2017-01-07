@@ -1,5 +1,3 @@
-# Unscented Kalman Filter Observer
-
 ## Description
 
 ## Use
