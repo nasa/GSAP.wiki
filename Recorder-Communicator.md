@@ -1,5 +1,3 @@
-# Recorder Communicator
-
 ## Description
 This communicator is used to record data to a delimited file. The file includes a header row with the names of each value.
 
