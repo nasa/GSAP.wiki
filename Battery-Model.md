@@ -1,5 +1,3 @@
-# Battery
-
 ## Description
 BATTERY MODEL WITH MODEL-BASED PROGNOSER
 
