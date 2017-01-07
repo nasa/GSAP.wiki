@@ -1,5 +1,5 @@
 ## Description
-This communicator is used for testing. It sets the value of every sensor to a random number in a range specified in the configuration file (see (configuration)[#configuration]).
+This communicator is used for testing. It sets the value of every sensor to a random number in a range specified in the configuration file (see [configuration](#configuration)).
 
 ## Use
 
