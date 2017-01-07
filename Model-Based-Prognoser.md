@@ -1,5 +1,3 @@
-# Model-Based Prognoser
-
 ## Description
 
 ### Models
