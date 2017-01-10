@@ -1,5 +1,5 @@
 ## Description
-This is a physics-based battery model to be used with [[Model Based Prognoser]]. For more information see the following paper:
+This is a physics-based battery model to be used with [[Model Based Prognoser]]. For more information, see the following paper:
 
 * [Electrochemistry-based Battery Modeling for Prognostics](http://www.phmsociety.org/sites/phmsociety.org/files/phm_submission/2013/phmc_13_040.pdf)
 
