@@ -1,8 +1,7 @@
 ## Description
-BATTERY MODEL WITH MODEL-BASED PROGNOSER
+This is a physics-based battery model to be used with [Model-Based Prognoser](#model-based-prognoser).
 
 ## Use
-DESCRIPTION
 
 ## Configuration
 | Parameter | Description |
