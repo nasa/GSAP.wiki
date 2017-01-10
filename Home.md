@@ -55,7 +55,7 @@ This is done for Prognosers that do not follow the modelBasedPrognoser pattern. 
 
 If you are not using modelBasedPrognoser follow the following instructions to create a new Prognoser:
 
-1. Copy EmptyPrognoser.cpp and EmptyPrognoser.h and rename to the name of your prognoser
+1. Copy EmptyPrognoser.cpp and EmptyPrognoser.h from the templates directory and rename to the name of your prognoser
 2. Follow the instructions inside EmptyPrognoser.cpp to create your prognoser
 
 ***
@@ -68,7 +68,7 @@ The GSAP Communicator Library is shipped with a few standard communicators. Thes
 #### Adding New Communicators
 To connect GSAP to your system you may need to create a new communicator. To create a new communicator do the following:
 
-1. Copy EmptyCommunicator.cpp and EmptyCommunicator.h and rename to the name of your communicator
+1. Copy EmptyCommunicator.cpp and EmptyCommunicator.h from the templates directory and rename to the name of your communicator
 2. Follow the instructions inside EmptyCommunicator.cpp to create your communicator
 
 ***
@@ -93,7 +93,10 @@ The GSAP Support Library includes a number of generic tools useful for conductin
 * **[Battery](Battery Model)** 
 
 ### Adding new Models
-DESCRIPTION COMING SOON
+To add new models to the system do the following:
+
+1. Copy EmptyModel.cpp and EmptyModel.h from the templates directory and rename to the name of your model
+2. Follow the instructions inside EmptyModel.cpp to create your model
 
 ***
 ##The Algorithm library
@@ -108,5 +111,14 @@ The algorithm collection includes a number of prognostic algorithms. These can b
    * **[Monte Carlo](Monte Carlo Predictor)**
    * **Latin Hyper-Cube: COMING SOON**
 
-### Adding new Algorithms
-DESCRIPTION COMING SOON
+### Adding new Observers
+To add new observers to the system do the following:
+
+1. Copy EmptyObserver.cpp and EmptyObserver.h from the templates directory and rename to the name of your observer
+2. Follow the instructions inside EmptyObserver.cpp to create your observer
+
+### Adding new Predictors
+To add new observers to the system do the following:
+
+1. Copy EmptyPredictor.cpp and EmptyPredictor.h from the templates directory and rename to the name of your predictor
+2. Follow the instructions inside EmptyObserver.cpp to create your predictor
