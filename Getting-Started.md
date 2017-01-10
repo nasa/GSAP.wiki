@@ -6,6 +6,53 @@ Cmake (https://cmake.org)
 ## Compiling
 Compile using the cmake list included and the cmake tool (https://cmake.org)
 
+## Configuring
+A GSAP distribution is tuned using configuration files. There are three types of configuration files: the Primary Configuration File, Prognoser Configuration Files, and Communicator Configuration Files. These are described further below.
+
+### Primary Configuration File
+This is the configuration file identified to the ProgManager. It identifies where all the other configuration files are, and specifies top-level configuration A list of the accepted parameters can be seen below:
+
+| Parameter  | Description |
+| ---------  | ----------- |
+| Prognosers | A list of the prognoser configuration files to use. A prognoser will be made for each configuration file in the list |
+| Communicators | A list of the communicator configuration files to use. A communicator will be made for each configuration file in the list |
+| CommManager.step_size [optional] | Wait time between iterations of the commmanager in milliseconds |
+
+### Prognoser Configuration Files
+This is for configuring prognosers. Individual prognosers can have their own
+configuration parameters, which are documented with the prognoser. A list of the general
+configuration parameters that would be accepted by any prognoser can be seen
+below.
+
+| Parameter | Description |
+| --------- | ----------- |
+| type [Required] | The type of prognoser (ex: modelBasedPrognoser) |
+| name [Required] | The name of the component being prognosed (ex: battery1) |
+| id [Required]   | A unique identifier for the piece of hardware being prognosed (ex: Serial Number) |
+| histPath [Optional] | A path for the history files |
+| inTags [Optional] | A list of tags expected from communicators |
+| resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
+
+### Prognoser Configuration Files
+This is for configuring prognosers. Individual prognosers can have their own
+configuration parameters, which are documented with the prognoser. A list of the general
+configuration parameters that would be accepted by any prognoser can be seen
+below.
+
+| Parameter | Description |
+| --------- | ----------- |
+| type [Required] | The type of prognoser (ex: modelBasedPrognoser) |
+| name [Required] | The name of the component being prognosed (ex: battery1) |
+| id [Required]   | A unique identifier for the piece of hardware being prognosed (ex: Serial Number) |
+| histPath [Optional] | A path for the history files |
+| inTags [Optional] | A list of tags expected from communicators |
+| resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
+
+Visit the specific prognoser, model, or algorithm description pages for information on additional configuration parameters.
+
+### Communicator Configuration Files
+There are no common communicator parameters. Visit the specific communicator description pages for information on additional configuration parameters specific to those communicators.
+
 ## Running
 Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant prognostic configuration file.
 
