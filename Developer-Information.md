@@ -1,3 +1,5 @@
+# NOTE: THIS PAGE IS STILL UNDER CONSTRUCTION
+
 # Development Focuses
 1. **Usability**: GSAP should be very easy to use. MORE
 2. **Compatibility**: GSAP should be compatible across many OSs (Windows, Mac,
