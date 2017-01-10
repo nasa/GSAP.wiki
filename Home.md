@@ -1,4 +1,4 @@
-#<div align="center"> **Note: The wiki and repository is currently under development. Please come back later for the completed GSAP repository and associated support wiki** </div>
+#<div align="center"> **Note: The wiki is currently under development. Please come back later for the completed support wiki** </div>
 
 [The Prognoser Library](#the-prognoser-library) 
 | [The Communicator Library](#the-communicator-library)
