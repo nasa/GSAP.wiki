@@ -1,22 +1,39 @@
 ## Description
+The model-based prognoser uses the model-based prognostics framework introduced by 
+Indranil Roychoudhury and Matthew Daigle to perform prognostics. This method utilizes a system model, an observer algorithm, and a predictor algorithm. More details on this method can be found in the following paper:
+
+* [An Integrated Model-Based Diagnostic and Prognostic Framework](https://ti.arc.nasa.gov/publications/3732/download/)
 
 ### Models
+The following model is included with the GSAP framework.
 
-* **[Battery Model](https://github.com/nasa/GSAP/wiki/Battery-Model)**
+* **[Battery](https://github.com/nasa/GSAP/wiki/Battery-Model)**
 
-#### Adding New Models
-New models are created with a new class that derives from either the Model class
-or the PrognosticsModel class. Models from the Model class implement only state
-and output equations. Models from the PrognosticsModel class implement also
-input equations (used to generate predicted inputs for a system being modeled)
-and a threshold equation (used to define events to be predicted, e.g., failure).
+### Adding new Models
+To add new models to the system do the following:
+
+1. Copy EmptyModel.cpp and EmptyModel.h from the templates directory and rename to the name of your model
+2. Follow the instructions inside EmptyModel.cpp to create your model
 
 ### Observers
-
+The following Observer is included with the Prognostics Support Library:
 * **[Unscented Kalman Filter](https://github.com/nasa/GSAP/wiki/Unscented-Kalman-Filter-Observer)**
 
+### Adding new Observers
+To add new observers to the system do the following:
+
+1. Copy EmptyObserver.cpp and EmptyObserver.h from the templates directory and rename to the name of your observer
+2. Follow the instructions inside EmptyObserver.cpp to create your observer
+
 ### Predictors
+The following Predictor is included with the Prognostics Support Library:
 * **[Monte Caro](https://github.com/nasa/GSAP/wiki/Monte-Carlo-Predictor)**
+
+### Adding new Predictors
+To add new observers to the system do the following:
+
+1. Copy EmptyPredictor.cpp and EmptyPredictor.h from the templates directory and rename to the name of your predictor
+2. Follow the instructions inside EmptyObserver.cpp to create your predictor
 
 ## Use
 
