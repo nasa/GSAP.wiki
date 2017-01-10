@@ -1,7 +1,6 @@
-INTRO 
-
 ## Requirements
 Cmake (https://cmake.org)
+Compiler capable of building C++11
 
 ## Compiling
 Compile using the cmake list included and the cmake tool (https://cmake.org)
@@ -54,7 +53,7 @@ Visit the specific prognoser, model, or algorithm description pages for informat
 There are no common communicator parameters. Visit the specific communicator description pages for information on additional configuration parameters specific to those communicators.
 
 ## Running
-Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant prognostic configuration file.
+Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant prognostic configuration file. See example/progMain.cpp.
 
 Once the GSAP deployment is started up, a command prompt should appear. Here you can command the deployment between four modes:
 * **Enabled**: This is the mode that that the system starts in. In this mode the communicators are initialized and running, and the prognosers are initialized, but not yet running. To start the prognosers use the start command.
