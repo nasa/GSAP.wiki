@@ -1,5 +1,5 @@
 ## Description
-This is a physics-based battery model to be used with [Model-Based Prognoser](#model-based-prognoser).
+This is a physics-based battery model to be used with [[Model Based Prognoser]].
 
 ## Use
 
