@@ -1,8 +1,10 @@
 ## Description
-The model-based prognoser uses the model-based prognostics framework introduced by 
-Indranil Roychoudhury and Matthew Daigle to perform prognostics. This method utilizes a system model, an observer algorithm, and a predictor algorithm. More details on this method can be found in the following paper:
 
-* [An Integrated Model-Based Diagnostic and Prognostic Framework](https://ti.arc.nasa.gov/publications/3732/download/)
+The model-based prognoser implements the model-based prognostics paradigm. In model-based prognostics, a model of the system is used for both state estimation and prediction. The paradigm is general, in that given the system model, any appropriate state estimation algorithm (observer) and prediction algorithm can be used. In using a model-based prognoser, the user selects the model to use, the observer to use, and the predictor to use, along with configuration parameters specific to the selected model and algorithms.
+
+For more details on this approach to prognostics, see the following paper:
+
+* [Model-based Prognostics with Concurrent Damage Progression Processes](http://matthewjdaigle.com/pubs/DaigleEtAl-PrognosticsConcurrentDamage-SMC.pdf)
 
 ### Models
 The following model is included with the GSAP framework.
@@ -27,7 +29,7 @@ To add new observers to the system do the following:
 
 ### Predictors
 The following Predictor is included with the Prognostics Support Library:
-* **[Monte Caro](https://github.com/nasa/GSAP/wiki/Monte-Carlo-Predictor)**
+* **[Monte Carlo](https://github.com/nasa/GSAP/wiki/Monte-Carlo-Predictor)**
 
 ### Adding new Predictors
 To add new observers to the system do the following:
