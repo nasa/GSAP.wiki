@@ -1,11 +1,14 @@
 ## Requirements
-Cmake (https://cmake.org)
-Compiler capable of building C++11
+* Cmake (https://cmake.org)
+* Compiler capable of building C++11
 
 ## Compiling
-Compile using the cmake list included and the cmake tool (https://cmake.org)
+1. Use the CMakeLists file with cmake to generate a makefile or other code compilation tool.
+2. Compile to create Framework and Support Libraries, along with the example and unit test executables.
+3. Compile the Framework and Support Libraries with your main function (see examples/progMain.cpp for an example), and any additional prognosers, communicators, models, observers, or predictors. 
+    * Note: The main function must register any new prognosers, communicators, models, observers, or predictors with the relevant factory, and identify the primary configuration file [see Configuring](#configuring)
 
-## Configuring
+##Configuring
 A GSAP distribution is tuned using configuration files. There are three types of configuration files: the Primary Configuration File, Prognoser Configuration Files, and Communicator Configuration Files. These are described further below.
 
 ### Primary Configuration File
