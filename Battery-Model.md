@@ -5,6 +5,8 @@ This is a physics-based battery model to be used with [[Model Based Prognoser]].
 
 ## Use
 
+To use the battery model, create a new Battery object. The model can be simulated using the state, output, input, threshold, and predicted output equations. The initialize function will initialize the state vector based on initial measured input and output values, based on certain assumptions (battery is sufficiently at rest).
+
 ## Configuration
 
 Configuration parameters allow the user to specify the battery model parameters. By default, the parameters values are set to those for an 18650 Li-ion cell. All configurable parameters are listed in the table below. Most users will want to modify only qMobile, Ro, and VEOD.
