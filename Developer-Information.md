@@ -9,13 +9,13 @@
 5. **Scalability**: GSAP should be designed to be scalable, capable of running with many prognosers and communicators, and large amounts of data.
 
 ## Components
-GSAP itself consists of the framework 
+GSAP itself consists of the framework, and support library, described below.
 
 ### Framework
 The framework contains the core functionality for running GSAP, including the logic used to run initiate and run prognostics. There are also a few prognosers and communicators that are distributed with GSAP, these are considered part of the Framework.
 
-### Support
-The support library contains the discrete functions to support prognosers, communicators, and the framework. This includes things such as the logger, statistics tools, filters, configuration management tools, etc.
+### Support Library
+The support library is a collection of tools to support prognosers, communicators, and the framework. This includes things such as the logger, statistics tools, filters, configuration management tools, etc.
 
 # Logging 
 ThreadSafeLog contains a singleton class for logging messages for debugging. This should be used heavily throughout GSAP. Create a reference to the singleton logger object using the following line:
