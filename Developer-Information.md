@@ -41,6 +41,6 @@ The verbosity can be set anywhere using logger.setVerbosity(). All messages of t
 
 If verbosity is set to INFO, only the second line will be written. If verbosity is set to ERROR, nothing will be written. Finally, if verbosity is set to TRACE, both lines will be written.
 
-NOTE: DO NOT USE setVerbosity inside any Framework or Support files. This should only be done by the end user in their main file.
+NOTE: DO NOT use setVerbosity inside any Framework or Support files. This should only be done by the end user in their main file.
 
 # Troubleshooting
