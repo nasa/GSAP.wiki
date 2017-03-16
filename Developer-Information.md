@@ -18,7 +18,7 @@ The framework contains the core functionality for running GSAP, including the lo
 The support library contains the discrete functions to support prognosers, communicators, and the framework. This includes things such as the logger, statistics tools, filters, configuration management tools, etc.
 
 # Logging 
-ThreadSafeLog contains a singleton class for logging messages for debugging. This should be used heavily throughout GSAP. Create a regference to the singleton logger object using the following line:
+ThreadSafeLog contains a singleton class for logging messages for debugging. This should be used heavily throughout GSAP. Create a reference to the singleton logger object using the following line:
 1. Log & logger = Log::Instance();
 
 To use the log you can then use the WriteLine and FormatLine functions. These functions take the logging level (described below), the tag (Some identifier for that piece of code: Could be a class name), and the message. For example
@@ -32,7 +32,7 @@ The first argument is the level of the log. Choose from the following list:
 3. ERROR: All errors not covered by FATAL<br />
 4. WARN: Potentially, but not definitely, incorrect behavior<br />
 5. INFO: Information about normal actions taken by the plugin.
-6. DEBUG: More verbose information usefull for debugging.
+6. DEBUG: More verbose information useful for debugging.
 7. TRACE: Log all the things!
 
 The verbosity can be set anywhere using logger.setVerbosity(). All messages of that severity or above will then be written to the log. For example. If you have the following lines:
