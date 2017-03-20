@@ -10,7 +10,7 @@
 
 **Algorithm Library**
 * [[Unscented Kalman Filter Observer]]
-* **Particle Filter Observer-COMING SOON**
+* [[Particle Filter]]
 * [[Monte Carlo Predictor]]
 * **Latin Hyper-Cube Predictor-COMING SOON**
 
