@@ -9,7 +9,7 @@
 * [[Battery Model]]
 
 **Algorithm Library**
-* [[Unscented Kalman Filter]]
+* [[Unscented Kalman Filter Observer]]
 * [[Particle Filter]]
 * [[Monte Carlo Predictor]]
 * **Latin Hyper-Cube Predictor-COMING SOON**
