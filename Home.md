@@ -90,7 +90,7 @@ The GSAP Support Library includes a number of generic tools useful for conductin
 
 [comment]: # (CT: DESCRIPTION NEEDED)
 
-* **[Battery](Battery Model)** 
+* **[[Battery Model]]** 
 
 ### Adding new Models
 To add new models to the system do the following:
