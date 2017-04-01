@@ -36,25 +36,17 @@ below.
 | inTags [Optional] | A list of tags expected from communicators |
 | resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
 
-### Prognoser Configuration Files
-This is for configuring prognosers. Individual prognosers can have their own
-configuration parameters, which are documented with the prognoser. A list of the general
-configuration parameters that would be accepted by any prognoser can be seen
+Visit the specific prognoser, model, or algorithm description pages for information on additional configuration parameters.
+
+### Communicator Configuration Files
+This is for configuring communicators. Individual communicators can have their own
+configuration parameters, which are documented with the communicator. A list of the general
+configuration parameters that would be accepted by any communicator can be seen
 below.
 
 | Parameter | Description |
 | --------- | ----------- |
-| type [Required] | The type of prognoser (ex: modelBasedPrognoser) |
-| name [Required] | The name of the component being prognosed (ex: battery1) |
-| id [Required]   | A unique identifier for the piece of hardware being prognosed (ex: Serial Number) |
-| histPath [Optional] | A path for the history files |
-| inTags [Optional] | A list of tags expected from communicators |
-| resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
-
-Visit the specific prognoser, model, or algorithm description pages for information on additional configuration parameters.
-
-### Communicator Configuration Files
-There are no common communicator parameters. Visit the specific communicator description pages for information on additional configuration parameters specific to those communicators.
+| type [Required] | The type of prognoser (ex: recorder) |
 
 ## Running
 Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant prognostic configuration file. See example/progMain.cpp.
