@@ -82,8 +82,11 @@ The GSAP Support Library includes a number of generic tools useful for conductin
 * **Matrix**
 * **ProgData**
 * **Statistical Tools**
+* **TCPSocket**
+* **TCPServer**
 * **Thread Safe Log**
 * **UData**
+* **UDPSocket**
 
 ***
 ## The Model Library
