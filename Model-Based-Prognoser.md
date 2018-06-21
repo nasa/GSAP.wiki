@@ -40,14 +40,17 @@ To add new observers to the system do the following:
 ## Use
 
 ## Configuration
-If you are using the Model-based prognoser, it has its own set of configuration
-parameters that it accepts. These are detailed below. Note: The general prognoser configuration parameters from the [getting started](Getting Started) page are also needed
+The configuration parameters for the model-based prognoser are described below:
 
 
 | Parameter | Description |
 | --------- | ----------- |
+| type [Required] | The type of prognoser (ex: modelBasedPrognoser) |
+| name [Required] | The name of the component being prognosed (ex: battery1) |
+| id [Required]   | A unique identifier for the piece of hardware being prognosed (ex: Serial Number) |
+| inTags [Required] | A list of tags expected from communicators in format local_name : global_name (e.g., inTags: voltage:volts, power:pwr, temperature:temp) |
 | model [Required] | The model to be used by the modelBasedPrognoser |
 | observer [Required] | The observer to be used by the modelBasedPrognoser |
 | predictor [Required] | The predictor to be used by the modelBasedPrognoser |
-| Predictor.numSamples [Required] | The number of samples used by a predictor. |
-| Predictor.horizon [Required] | The time horizon for prediction (in seconds), which is relative to the current time. |
+| histPath [Optional] | A path for the history files |
+| resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
