@@ -10,7 +10,8 @@ The Monte Carlo Predictor is configured by specifying the system model and the v
 
 | Parameter | Description |
 | --------- | ----------- |
-| Model.processNoise [Required] | This is a vector consisting of the variances of each process noise term. There exists a process noise term corresponding to every state in the model, and is assumed to follow a Gaussian distribution with zero mean and variance specified in the configuration file. |
-| Predictor.inputUncertanty [Required] | A specification of the uncertainty in the input parameters specifying the future inputs to the system. For the battery model, it expects quadruples of  numbers, one for each loading segment: the mean of the load (in W), the standard deviation of the load, the mean of the segment duration (relative to the initial time) and the standard deviation of the segment duration. |
+| Predictor.numSamples [Required] | The number of samples used by a predictor. |
+| Predictor.horizon [Required] | The time horizon for prediction (in seconds), which is relative to the current time. |
+| Predictor.loadEstimator [Optional] | The load estimator to use, the default is Floating Average Load Estimator |
 
 ## Questions 
