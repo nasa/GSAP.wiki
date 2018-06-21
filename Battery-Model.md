@@ -13,6 +13,7 @@ Configuration parameters allow the user to specify the battery model parameters.
 
 | Parameter | Description |
 | --------- | ----------- |
+| Model.processNoise [Required] | This is a vector consisting of the variances of each process noise term. There exists a process noise term corresponding to every state in the model and is assumed to follow a Gaussian distribution with zero mean and variance specified in the configuration file. |
 | Battery.An0 [Optional] | Empirical parameter for negative electrode in Redlich-Kister expansion. |
 | Battery.An1 [Optional] | Empirical parameter for negative electrode in Redlich-Kister expansion. |
 | Battery.An10 [Optional] | Empirical parameter for negative electrode in Redlich-Kister expansion. |
