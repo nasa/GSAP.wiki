@@ -1,7 +1,7 @@
 ## Requirements
 * Cmake (https://cmake.org)
 * Compiler capable of building C++11 (tested with gcc 4.8.1 and Visual Studio 2015)
-* Tested with MacOS 10.11, Windows 7, Red Hat Linux, Debian Linux, and Ubuntu
+* Tested with MacOS 10.12, Red Hat Linux
 
 ## Compiling
 1. Use the CMakeLists file with cmake to generate a makefile or other code compilation tool.
@@ -32,8 +32,8 @@ below.
 | type [Required] | The type of prognoser (ex: modelBasedPrognoser) |
 | name [Required] | The name of the component being prognosed (ex: battery1) |
 | id [Required]   | A unique identifier for the piece of hardware being prognosed (ex: Serial Number) |
+| inTags [Required] | A list of tags expected from communicators in format local_name : global_name (e.g., inTags: voltage:volts, power:pwr, temperature:temp) |
 | histPath [Optional] | A path for the history files |
-| inTags [Optional] | A list of tags expected from communicators |
 | resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
 
 Visit the specific prognoser, model, or algorithm description pages for information on additional configuration parameters.
@@ -52,13 +52,13 @@ below.
 Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant prognostic configuration file. See example/progMain.cpp.
 
 Once the GSAP deployment is started up, a command prompt should appear. Here you can command the deployment between four modes:
-* **Enabled**: This is the mode that that the system starts in. In this mode the communicators are initialized and running, and the prognosers are initialized, but not yet running. To start the prognosers use the start command.
+* **Enabled**: This is the mode that that the system starts in. In this mode the communicators are initialized and running, and the prognosers are initialized, but not yet running. To start the prognosers use the start command. This mode is entered using the ProgManager::enable() method.
 
-* **Started**: In this mode both the communicators and prognosers are running. From here the prognosers can be paused with the pause command, and the system can be stopped with the stop command.
+* **Started**: In this mode both the communicators and prognosers are running. From here the prognosers can be paused with the pause command, and the system can be stopped with the stop command. This mode is entered using the ProgManager::start() method.
 
-* **Paused**: At this point the communicators continue, but the prognosers have paused. From here the prognosers can be resumed with the resume command and the system can be stopped with the stop command
+* **Paused**: At this point the communicators continue, but the prognosers have paused. From here the prognosers can be resumed with the resume command and the system can be stopped with the stop command. This mode is entered using the ProgManager::pause() method.
 
-* **Stop**: This is the mode where everything is shut down, after execution. GSAP can be stopped using the stop command at any time.
+* **Stop**: This is the mode where everything is shut down, after execution. GSAP can be stopped using the stop command at any time. This mode is entered using the ProgManager::stop() method.
 
 The GSAP deployment keeps a log file (log.txt) of all operations in the same
 directory as the executable.
