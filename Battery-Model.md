@@ -1,3 +1,19 @@
+<table>
+  <tr><td colspan="2" align="center"><b>Battery Model Summary</b></td></tr>
+  <tr>
+    <td>Name</td>
+    <td><i>battery</i></td>
+  </td>
+  <tr>
+    <td>Events</td>
+    <td><i>EOD</i>: End of Discharge</td>
+  </tr>
+  <tr>
+    <td>Input</td>
+    <td><i>power</i>, <i>voltage</i>, <i>temperature</i></td>
+  </tr>
+</table>
+
 ## Description
 This is a physics-based battery model to be used with [[Model Based Prognoser]]. For more information, see the following paper:
 
@@ -6,6 +22,13 @@ This is a physics-based battery model to be used with [[Model Based Prognoser]].
 ## Use
 
 To use the battery model, create a new Battery object. The model can be simulated using the state, output, input, threshold, and predicted output equations. The initialize function will initialize the state vector based on initial measured input and output values, based on certain assumptions (battery is sufficiently at rest).
+
+## Required Input Tags
+
+The following input tags must be specified in the inTags configuration:
+* _power_: Battery power in Watts
+* _voltage_: Battery voltage in Volts
+* _temperature_: Battery temperature
 
 ## Configuration
 
