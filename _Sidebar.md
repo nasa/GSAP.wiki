@@ -14,6 +14,10 @@
 * [[Monte Carlo Predictor]]
 * **Latin Hyper-Cube Predictor-COMING SOON**
 
+**Load Estimators**
+* [[ConstLoadEstimator]]
+* [[MovingAverageLoadEstimator]]
+
 **Communicators**
 * [[Playback Communicator]]
 * [[Recorder Communicator]]
