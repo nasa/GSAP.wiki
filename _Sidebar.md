@@ -5,13 +5,13 @@
 **Model Library**
 * [[Battery Model]]
 
+**Prognosers Library**
+* [[Model Based Prognoser]]
+
 **Communicators**
 * [[Playback Communicator]]
 * [[Recorder Communicator]]
 * [[Random Communicator]]
-
-**Prognosers Library**
-* [[Model Based Prognoser]]
 
 **Load Estimators**
 * [[ConstLoadEstimator]]
@@ -22,7 +22,6 @@
 * [[Particle Filter]]
 * [[Monte Carlo Predictor]]
 * **Latin Hyper-Cube Predictor-COMING SOON**
-
 
 **Examples**
 * [[Developer Information]]
