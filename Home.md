@@ -9,7 +9,7 @@
 ## What is GSAP?
 The Generic Software Architecture for Prognostics (GSAP) is a framework for
 applying prognostics. It makes applying prognostics more efficient by implementing many
-of the common elements across prognostic applications. The standard interface the GSAP framework provides
+of the common elements across prognostic applications. The standard interface of the GSAP framework
 enables adaptability of prognostic algorithms and models to systems of interest.
 
 The GSAP framework is used through the creation of communicators, prognosers, or
