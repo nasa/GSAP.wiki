@@ -45,7 +45,19 @@ This wiki aims to provide complete documentation and examples of how to use GSAP
 Introduces the features of GSAP to new users and provides guidance on how to use the rest of this wiki.
 
 ***
+## The Model Library
 
+[comment]: # (CT: DESCRIPTION NEEDED)
+
+* **[[Battery Model]]** 
+
+### Adding new Models
+To add new models to the system do the following:
+
+1. Copy EmptyModel.cpp and EmptyModel.h from the templates directory and rename to the name of your model
+2. Follow the instructions inside EmptyModel.cpp to create your model
+
+***
 ## The Prognoser Library 
 The GSAP Prognoser Library is shipped with one standard prognoser. It is listed below. Click on the prognoser name for more information.
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
@@ -88,18 +100,6 @@ The GSAP Support Library includes a number of generic tools useful for conductin
 * **UData**
 * **UDPSocket**
 
-***
-## The Model Library
-
-[comment]: # (CT: DESCRIPTION NEEDED)
-
-* **[[Battery Model]]** 
-
-### Adding new Models
-To add new models to the system do the following:
-
-1. Copy EmptyModel.cpp and EmptyModel.h from the templates directory and rename to the name of your model
-2. Follow the instructions inside EmptyModel.cpp to create your model
 
 ***
 ## The Algorithm library
