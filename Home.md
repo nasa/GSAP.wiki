@@ -20,6 +20,9 @@ described further below:
 * **Models**:
   Models are a method of representing the behavior of a component. A common way of performing prognostics is using a model that describes both the healthy and damaged behavior of the components. The ModelBasedPrognoser class uses the models to perform prognostics.
 
+* **Prognosers**:
+  This is the core of the GSAP system. Inside the prognosers is the core logic for performing prognostics. A new prognoser is created to support a new method for performing prognostics. Many prognostics systems follow a common model-based structure. Those systems do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class. For more information on this see the section Extending.
+
 * **Communicators**:
   Communicators are used to communicate data with the outside world. These
 function as interfaces with various data sources and sinks. Some examples could
@@ -27,9 +30,6 @@ be a playback agent that reads from a file, a GUI for displaying prognostic
 results, an automated report generator, or a client that connects into a network
 messaging system. These systems can receive data which will
 be used by prognosers or communicate the results with operators.
-
-* **Prognosers**:
-  This is the core of the GSAP system. Inside the prognosers is the core logic for performing prognostics. A new prognoser is created to support a new method for performing prognostics. Many prognostics systems follow a common model-based structure. Those systems do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class. For more information on this see the section Extending.
 
 
 Each of these components is configured through the use of configuration files.
