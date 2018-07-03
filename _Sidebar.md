@@ -2,11 +2,11 @@
 
 [[Getting Started]]
 
-**Prognosers Library**
-* [[Model Based Prognoser]]
-
 **Model Library**
 * [[Battery Model]]
+
+**Prognosers Library**
+* [[Model Based Prognoser]]
 
 **Algorithm Library**
 * [[Unscented Kalman Filter]]
