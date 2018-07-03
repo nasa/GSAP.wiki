@@ -47,7 +47,7 @@ Introduces the features of GSAP to new users and provides guidance on how to use
 ***
 
 ## The Prognoser Library 
-The GSAP Prognoser Library is shipped with a few standard prognosers. These are listed below. Click on the prognoser name for more information.
+The GSAP Prognoser Library is shipped with one standard prognoser. It is listed below. Click on the prognoser name for more information.
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
 #### Adding new prognosers
