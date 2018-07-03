@@ -59,7 +59,7 @@ To add new models to the system do the following:
 
 ***
 ## The Prognoser Library 
-The GSAP Prognoser Library is shipped with one standard prognoser. It is listed below. Click on the prognoser name for more information.
+The GSAP Prognoser Library is shipped with one standard prognoser that is listed below. Click on the prognoser name for more information.
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
 #### Adding new prognosers
@@ -103,7 +103,7 @@ The GSAP Support Library includes a number of generic tools useful for conductin
 
 ***
 ## The Algorithm library
-The algorithm collection includes a number of prognostic algorithms. These can be utilized by prognosers to perform prognostics
+The following algorithms can be utilized by prognosers to perform prognostics of the system.
 
 [comment]: # (CT: DESCRIPTION NEEDED)
 
