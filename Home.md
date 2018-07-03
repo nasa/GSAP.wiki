@@ -51,7 +51,7 @@ The GSAP Prognoser Library is shipped with one standard prognoser. It is listed 
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
 #### Adding new prognosers
-This is done for Prognosers that do not follow the modelBasedPrognoser pattern. If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser. In that case you use the ModelBasedPrognoser class and add a new Model.
+This is done for Prognosers that do not follow the ModelBasedPrognoser class pattern. If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser. In that case you use the ModelBasedPrognoser class and add a new Model.
 
 If you are not using ModelBasedPrognoser class follow the following instructions to create a new Prognoser:
 
