@@ -1,6 +1,6 @@
 ## Requirements
 * Cmake (https://cmake.org)
-* Compiler capable of building C++11 (tested with gcc 4.8.1 and Visual Studio 2017)
+* Compiler capable of building C++11 (tested with gcc 4.8.1 and LLVM version 8.1.0)
 * Tested with MacOS 10.12, Red Hat Linux
 
 ## Compiling
