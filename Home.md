@@ -23,14 +23,14 @@ described further below:
 function as interfaces with various data sources and sinks. Some examples could
 be a playback agent that reads from a file, a GUI for displaying prognostic
 results, an automated report generator, or a client that connects into a network
-messaging system (for example: SCADA). These systems can receive data which will
+messaging system. These systems can receive data which will
 be used by prognosers or communicate the results with operators.
 
 * **Prognosers**:
-  This is the core of the GSAP system. Inside the prognosers is the core logic for performing prognostics. A new prognoser is created to support a new method for performing prognostics. Many prognostics systems follow a common model-based structure. Those systems do not require the creation of a new prognoser, only the creation of a new model that will be used by the modelBasedPrognoser. For more information on this see the section Extending.
+  This is the core of the GSAP system. Inside the prognosers is the core logic for performing prognostics. A new prognoser is created to support a new method for performing prognostics. Many prognostics systems follow a common model-based structure. Those systems do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class. For more information on this see the section Extending.
 
 * **Models**:
-  Models are a method of representing the behavior of a component. A common way of performing prognostics is using a model that describes both the healthy and damaged behavior of the components. The modelBasedPrognoser uses the models to perform prognostics.
+  Models are a method of representing the behavior of a component. A common way of performing prognostics is using a model that describes both the healthy and damaged behavior of the components. The ModelBasedPrognoser class uses the models to perform prognostics.
 
 Each of these components is configured through the use of configuration files.
 This allows for a GSAP deployment to be configured to a new configuration or
@@ -51,9 +51,9 @@ The GSAP Prognoser Library is shipped with a few standard prognosers. These are 
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
 #### Adding new prognosers
-This is done for Prognosers that do not follow the modelBasedPrognoser pattern. If you are using the modelBasedPrognoser pattern, you do not need to create a new Prognoser. In that case you use the modelBasedPrognoser and add a new Model.
+This is done for Prognosers that do not follow the modelBasedPrognoser pattern. If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser. In that case you use the ModelBasedPrognoser class and add a new Model.
 
-If you are not using modelBasedPrognoser follow the following instructions to create a new Prognoser:
+If you are not using ModelBasedPrognoser class follow the following instructions to create a new Prognoser:
 
 1. Copy EmptyPrognoser.cpp and EmptyPrognoser.h from the templates directory and rename to the name of your prognoser
 2. Follow the instructions inside EmptyPrognoser.cpp to create your prognoser
