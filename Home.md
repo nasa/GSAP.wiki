@@ -94,7 +94,6 @@ The following algorithms can be utilized by prognosers to perform prognostics of
    * **[[Particle Filter |Particle-Filter]]**
 * **Predictors**
    * **[[Monte Carlo | Monte Carlo Predictor]]**
-   * **Latin Hyper-Cube: COMING SOON**
 
 ### Adding new Observers
 To add new observers to the system do the following:
