@@ -2,7 +2,6 @@
 
 [The Prognoser Library](#the-prognoser-library) 
 | [The Communicator Library](#the-communicator-library)
-| [The Support Library](#the-support-library) 
 | [The Model Library](#the-model-library)
 | [The Algorithm Library](#the-algorithm-library)
 
@@ -83,24 +82,6 @@ To connect GSAP to your system you may need to create a new communicator. To cre
 
 1. Copy EmptyCommunicator.cpp and EmptyCommunicator.h from the templates directory and rename to the name of your communicator
 2. Follow the instructions inside EmptyCommunicator.cpp to create your communicator
-
-***
-## The Support Library
-The GSAP Support Library includes a number of generic tools useful for conducting prognostics. These include:
-
-[comment]: # (CT: We should add descriptions and separate pages for this)
-
-* **ConfigMap** 
-* **GaussianVariable**
-* **Matrix**
-* **ProgData**
-* **Statistical Tools**
-* **TCPSocket**
-* **TCPServer**
-* **Thread Safe Log**
-* **UData**
-* **UDPSocket**
-
 
 ***
 ## The Algorithm library
