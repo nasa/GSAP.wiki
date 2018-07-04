@@ -13,7 +13,7 @@
 A GSAP distribution is tuned using configuration files. There are three types of configuration files: the Primary Configuration File, Prognoser Configuration Files, and Communicator Configuration Files. These are described further below.
 
 ### Primary Configuration File
-This is the configuration file identified to the ProgManager. It identifies where all the other configuration files are, and specifies top-level configuration A list of the accepted parameters can be seen below:
+This is the configuration file passed to the ProgManager. It identifies where all the other configuration files are, and specifies top-level configuration. A list of the accepted parameters can be seen below:
 
 | Parameter  | Description |
 | ---------  | ----------- |
