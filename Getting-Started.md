@@ -8,7 +8,20 @@
 2. Compile to create Framework and Support Libraries, along with the example and unit test executables.
 3. Compile the Framework and Support Libraries with your main function (see examples/progMain.cpp for an example), and any additional prognosers, communicators, models, observers, or predictors. 
     * Note: The main function must register any new prognosers, communicators, models, observers, or predictors with the relevant factory, and identify the primary configuration file [see Configuring](#configuring)
+## Running
+Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant prognostic configuration file. See example/progMain.cpp.
 
+Once the GSAP deployment is started up, a command prompt should appear. Here you can command the deployment between four modes:
+* **Enabled**: This is the mode that that the system starts in. In this mode the communicators are initialized and running, and the prognosers are initialized, but not yet running. To start the prognosers use the start command. This mode is entered using the ProgManager::enable() method.
+
+* **Started**: In this mode both the communicators and prognosers are running. From here the prognosers can be paused with the pause command, and the system can be stopped with the stop command. This mode is entered using the ProgManager::start() method.
+
+* **Paused**: At this point the communicators continue, but the prognosers have paused. From here the prognosers can be resumed with the resume command and the system can be stopped with the stop command. This mode is entered using the ProgManager::pause() method.
+
+* **Stop**: This is the mode where everything is shut down, after execution. GSAP can be stopped using the stop command at any time. This mode is entered using the ProgManager::stop() method.
+
+The GSAP deployment keeps a log file (log.txt) of all operations in the same
+directory as the executable.
 ## Configuring
 A GSAP distribution is tuned using configuration files. There are three types of configuration files: the Primary Configuration File, Prognoser Configuration Files, and Communicator Configuration Files. These are described further below.
 
@@ -48,17 +61,3 @@ below.
 | --------- | ----------- |
 | type [Required] | The type of prognoser (ex: recorder) |
 
-## Running
-Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant prognostic configuration file. See example/progMain.cpp.
-
-Once the GSAP deployment is started up, a command prompt should appear. Here you can command the deployment between four modes:
-* **Enabled**: This is the mode that that the system starts in. In this mode the communicators are initialized and running, and the prognosers are initialized, but not yet running. To start the prognosers use the start command. This mode is entered using the ProgManager::enable() method.
-
-* **Started**: In this mode both the communicators and prognosers are running. From here the prognosers can be paused with the pause command, and the system can be stopped with the stop command. This mode is entered using the ProgManager::start() method.
-
-* **Paused**: At this point the communicators continue, but the prognosers have paused. From here the prognosers can be resumed with the resume command and the system can be stopped with the stop command. This mode is entered using the ProgManager::pause() method.
-
-* **Stop**: This is the mode where everything is shut down, after execution. GSAP can be stopped using the stop command at any time. This mode is entered using the ProgManager::stop() method.
-
-The GSAP deployment keeps a log file (log.txt) of all operations in the same
-directory as the executable.
