@@ -47,7 +47,7 @@ Introduces the features of GSAP to new users and provides guidance on how to use
 ## The Model Library
 
 [comment]: # (CT: DESCRIPTION NEEDED)
-So far, the GSAP Model Library consists of the Battery Model.
+So far, the GSAP Model Library consists of the Battery Model. Click on the model for more information.
 
 * **[[Battery Model]]** 
 
