@@ -12,7 +12,7 @@ of the common elements across prognostic applications. The standard interface of
 enables adaptability of prognostic algorithms and models to systems of interest.
 
 The GSAP framework is used through the creation of communicators, prognosers, or
-models (the deployment layer). The elements of the deployment layer plugs into
+models (the deployment layer). The elements of the deployment layer plug into
 the framework and use the tools of the support layer. These elements are
 described further below:
 
