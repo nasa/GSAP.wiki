@@ -1,7 +1,7 @@
 ## Requirements
 * Cmake (https://cmake.org)
-* Compiler capable of building C++11 (tested with gcc 4.8.1 and LLVM version 8.1.0)
-* Tested with MacOS 10.12, Red Hat Linux
+* Compiler capable of building C++11 (tested with gcc 4.8.1 and Clang)
+* Tested with MacOS 10.12, Red Hat Enterprise Linux
 
 ## Compiling
 1. Use the CMakeLists file with cmake to generate a makefile or other code compilation tool.
