@@ -1,3 +1,10 @@
+Communicators are used to communicate data with the outside world. These
+function as interfaces with various data sources and sinks. Some examples could
+be a playback agent that reads from a file, a GUI for displaying prognostic
+results, an automated report generator, or a client that connects into a network
+messaging system. These systems can receive data which will
+be used by prognosers or communicate the results with operators.
+
 The GSAP Communicator Library is shipped with a few standard communicators. These are listed below. Click on the communicator name for more information.
 * **[[Recorder Communicator]]**: This communicator is used to record information to a comma-separated file
 * **[[Playback Communicator]]**: This communicator is used to playback data from a delimited file
