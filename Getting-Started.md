@@ -12,10 +12,11 @@ This page introduces the features of GSAP to new users and provides guidance on 
 ### Compiling Your Application
 3. Compile the Framework and Support Libraries with your main function (see examples/progMain.cpp for an example), and any additional prognosers, communicators, models, observers, or predictors. 
     * Note: The main function must register any new prognosers, communicators, models, observers, or predictors with the relevant factory, and identify the primary configuration file [see Configuring](#configuring)
-## Running
-Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant primary configuration file. See example/progMain.cpp.
 
 If unfamiliar with running CMake [click here](https://cmake.org/runningcmake/) for help.
+
+## Running
+Running a GSAP deployment requires an entry point. This entry point is a main function that registers any models, observers, predictors, prognosers, or communicators used with the relevant factory, and points the Prognostic Manager to the relevant primary configuration file. See example/progMain.cpp.
 
 Once the GSAP deployment is started up, you can command the deployment between four modes:
 * **Enabled**: This is the mode that that the system starts in. In this mode the communicators are initialized and running, and the prognosers are initialized, but not yet running. To start the prognosers use the start command. This mode is entered using the ProgManager::enable() method.
