@@ -1,5 +1,7 @@
-## The Prognoser Library 
+**Prognosers**:
+  This is the core of the GSAP system. Inside the prognosers is the core logic for performing prognostics. A new prognoser is created to support a new method for performing prognostics. Many prognostics systems follow a common model-based structure. Those systems do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class. For more information on this see the section Extending.
 The GSAP Prognoser Library is shipped with one standard prognoser that is listed below. Click on the prognoser name for more information.
+
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
 #### Adding new prognosers
