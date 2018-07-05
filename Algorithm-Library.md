@@ -1,0 +1,22 @@
+## The Algorithm library
+The following algorithms can be utilized by prognosers to perform prognostics of the system.
+
+[comment]: # (CT: DESCRIPTION NEEDED)
+
+* **Observers:**
+   * **[[Unscented Kalman Filter | Unscented-Kalman-Filter]]**
+   * **[[Particle Filter |Particle-Filter]]**
+* **Predictors**
+   * **[[Monte Carlo | Monte Carlo Predictor]]**
+
+### Adding new Observers
+To add new observers to the system do the following:
+
+1. Copy EmptyObserver.cpp and EmptyObserver.h from the templates directory and rename to the name of your observer
+2. Follow the instructions inside EmptyObserver.cpp to create your observer
+
+### Adding new Predictors
+To add new predictors to the system do the following:
+
+1. Copy EmptyPredictor.cpp and EmptyPredictor.h from the templates directory and rename to the name of your predictor
+2. Follow the instructions inside EmptyPredictor.cpp to create your predictor
