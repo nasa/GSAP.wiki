@@ -5,15 +5,15 @@
 [[Model Library]]
 * [[Battery Model]]
 
-**Prognosers Library**
+[[Prognosers Library]]
 * [[Model Based Prognoser]]
 
-**Communicators**
+[[Communicators]]
 * [[Playback Communicator]]
 * [[Recorder Communicator]]
 * [[Random Communicator]]
 
-**Load Estimators**
+[[Load Estimators]]
 * [[ConstLoadEstimator]]
 * [[MovingAverageLoadEstimator]]
 
