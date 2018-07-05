@@ -1,4 +1,3 @@
-## The Algorithm library
 The following algorithms can be utilized by prognosers to perform prognostics of the system.
 
 [comment]: # (CT: DESCRIPTION NEEDED)
