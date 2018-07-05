@@ -13,11 +13,11 @@
 * [[Recorder Communicator]]
 * [[Random Communicator]]
 
-[[Load Estimators]]
+**Load Estimators**
 * [[ConstLoadEstimator]]
 * [[MovingAverageLoadEstimator]]
 
-**Algorithm Library**
+[[Algorithm Library]]
 * [[Unscented Kalman Filter]]
 * [[Particle Filter]]
 * [[Monte Carlo Predictor]]
