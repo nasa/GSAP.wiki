@@ -1,10 +1,5 @@
 # <div align="center"> **Note: The wiki is currently under development. Please come back later for the completed support wiki** </div>
 
-[The Prognoser Library](#the-prognoser-library) 
-| [The Communicator Library](#the-communicator-library)
-| [The Model Library](#the-model-library)
-| [The Algorithm Library](#the-algorithm-library)
-
 ## What is GSAP?
 The Generic Software Architecture for Prognostics (GSAP) is a framework for
 applying prognostics. It makes applying prognostics more efficient by implementing many
