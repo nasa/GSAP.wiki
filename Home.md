@@ -6,7 +6,7 @@ applying prognostics. It makes applying prognostics more efficient by implementi
 of the common elements across prognostic applications. The standard interface of the GSAP framework
 enables adaptability of prognostic algorithms and models to systems of interest.
 
-![GSAP Layers](images/Layers.png)
+![](images/Layers.png)
 
 The GSAP framework is used through the creation of communicators, prognosers, or
 models (the deployment layer). The elements of the deployment layer plug into
