@@ -1,4 +1,4 @@
-Models are a method of representing the behavior of a component. A common way of performing prognostics is using a model that describes both the healthy and damaged behavior of the components. The ModelBasedPrognoser class uses the models to perform prognostics.
+Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. The ModelBasedPrognoser class uses the models to perform prognostics.
 
 [comment]: # (CT: DESCRIPTION NEEDED)
 So far, the GSAP Model Library consists of the Battery Model. Click on the model for more information.
