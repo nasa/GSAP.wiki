@@ -32,6 +32,8 @@ Each of these components is configured through the use of configuration files.
 This allows for a GSAP deployment to be configured to a new configuration or
 system without any software changes.
 
+![](https://github.com/nasa/GSAP/blob/master/images/gsapflowchart.png)
+
 GSAP was created by the [NASA Ames Research Center Diagnostics and Prognostics Group](https://ti.arc.nasa.gov/tech/dash/groups/diagnostics-and-prognostics/) 
 
 ## The Wiki
