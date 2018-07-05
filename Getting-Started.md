@@ -1,3 +1,5 @@
+This page introduces the features of GSAP to new users and provides guidance on how to use the rest of this wiki.
+
 ## Requirements
 * Cmake (https://cmake.org)
 * Compiler capable of building C++11 (tested with gcc 4.8.1 and Clang)
