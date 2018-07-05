@@ -1,4 +1,6 @@
-The following algorithms can be utilized by prognosers to perform prognostics of the system.
+Algorithms are utilized by prognosers to perform prognostics of the system.
+
+![](https://github.com/nasa/GSAP/blob/master/images/observerpredictor.png)
 
 [comment]: # (CT: DESCRIPTION NEEDED)
 
