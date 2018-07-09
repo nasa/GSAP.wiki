@@ -53,4 +53,5 @@ The configuration parameters for the model-based prognoser are described below:
 | observer [Required] | The observer to be used by the modelBasedPrognoser |
 | predictor [Required] | The predictor to be used by the modelBasedPrognoser |
 | histPath [Optional] | A path for the history files |
+| intervalDelay [Optional] | Delay (in milliseconds) between iteration of the prognoser loop |
 | resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
