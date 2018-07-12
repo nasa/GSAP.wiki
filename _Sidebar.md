@@ -13,7 +13,7 @@
 * [[Recorder Communicator]]
 * [[Random Communicator]]
 
-**Load Estimators**
+[[Load Estimators]]
 * [[ConstLoadEstimator]]
 * [[MovingAverageLoadEstimator]]
 
