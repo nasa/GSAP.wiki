@@ -14,4 +14,3 @@ The Monte Carlo Predictor is configured by specifying the system model and the v
 | Predictor.horizon [Required] | The time horizon for prediction (in seconds), which is relative to the current time. |
 | Predictor.loadEstimator [Optional] | The load estimator to use, the default is Floating Average Load Estimator |
 
-## Questions 
