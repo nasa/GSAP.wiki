@@ -1,4 +1,4 @@
-This page introduces the features of GSAP to new users and provides guidance on how to use the rest of this wiki.
+This page introduces the features of GSAP to new users and provides guidance on how to use the rest of this wiki. For review of what GSAP does and its framework [click here](https://github.com/nasa/GSAP/wiki).
 
 ## Requirements
 * Cmake (https://cmake.org)
@@ -67,4 +67,3 @@ below.
 | Parameter | Description |
 | --------- | ----------- |
 | type [Required] | The type of prognoser (ex: recorder) |
-
