@@ -1,6 +1,6 @@
 ## Description
 
-The model-based prognoser implements the model-based prognostics paradigm. In model-based prognostics, a model of the system is used for both state estimation and prediction. The paradigm is general, in that given the system model, any appropriate state estimation algorithm (observer) and prediction algorithm can be used. In using a model-based prognoser, the user selects the model to use, the observer to use, and the predictor to use, along with configuration parameters specific to the selected model and algorithms.
+In model-based prognostics, a model of the system is used for both state estimation and prediction. The paradigm is general, in that given the system model, any appropriate state estimation algorithm (observer) and prediction algorithm can be used. In using a model-based prognoser, the user selects the model to use, the observer to use, and the predictor to use, along with configuration parameters specific to the selected model and algorithms.
 
 For more details on this approach to prognostics, see the following paper:
 
