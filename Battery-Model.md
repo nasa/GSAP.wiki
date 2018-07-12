@@ -80,6 +80,3 @@ Configuration parameters allow the user to specify the battery model parameters.
 | Battery.xnMin [Optional] | Minimum mole fraction for negative electrode. |
 | Battery.xpMax [Optional] | Maximum mole fraction for positive electrode. |
 | Battery.xpMin [Optional] | Minimum mole fraction for positive electrode. |
-
-## Questions
-For questions on this model contact Matthew Daigle (matthew.j.daigle@nasa.gov)
