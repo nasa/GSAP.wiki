@@ -1,10 +1,10 @@
 ## Description
 
-MovingAverageLoadEstimator is a simple future load estimator that uses the past loading to estimate future loading.
+Moving Average Load Estimator is a simple future load estimator that uses the past loading to estimate future loading.
 
 ## Use
 
-A predictor algorithm will create a MovingAverageLoadEstimator and configure it based on the below configuration. On request, it produces estimates of future loading according to the configuration
+A predictor algorithm will create a Moving Average Load Estimator and configure it based on the below configuration. On request, it produces estimates of future loading according to the configuration
 
 ## Configuration
 
