@@ -6,9 +6,9 @@ For more details on this approach to prognostics, see the following paper:
 
 * [Model-based Prognostics with Concurrent Damage Progression Processes](http://matthewjdaigle.com/pubs/DaigleEtAl-PrognosticsConcurrentDamage-SMC.pdf)
 
-For information on selecting a model of the system, visit the *[Model Library](https://github.com/nasa/GSAP/wiki/Model-Library).
+For information on selecting a model of the system, visit the [Model Library](https://github.com/nasa/GSAP/wiki/Model-Library).
 
-For information on Observers and Predictors, visit the *[Algorithm Library](https://github.com/nasa/GSAP/wiki/Algorithm-Library).
+For information on Observers and Predictors, visit the [Algorithm Library](https://github.com/nasa/GSAP/wiki/Algorithm-Library).
 
 
 ## Use
