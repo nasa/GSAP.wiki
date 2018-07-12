@@ -1,10 +1,10 @@
 ## Description
 
-ConstLoadEstimator is a simple future load estimator for cases of constant loading
+Constant Load Estimator is a simple future load estimator for cases of constant loading.
 
 ## Use
 
-A predictor algorithm will create a ConstLoadEstimator and configure it based on the below configuration. On request, it produces estimates of future loading according to the configuration
+A predictor algorithm will create a Constant Load Estimator and configure it based on the below configuration. On request, it produces estimates of future loading according to the configuration.
 
 ## Configuration
 
