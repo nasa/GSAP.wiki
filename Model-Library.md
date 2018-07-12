@@ -1,3 +1,4 @@
+## Description
 Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. The ModelBasedPrognoser class uses the models to perform prognostics.
 
 ![](https://github.com/nasa/GSAP/blob/master/images/observerpredictor.png)
