@@ -1,3 +1,4 @@
+## Description
 Communicators are used to communicate data with the outside world. These
 function as interfaces with various data sources and sinks. Some examples could
 be a playback agent that reads from a file, a GUI for displaying prognostic
