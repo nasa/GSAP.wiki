@@ -6,36 +6,10 @@ For more details on this approach to prognostics, see the following paper:
 
 * [Model-based Prognostics with Concurrent Damage Progression Processes](http://matthewjdaigle.com/pubs/DaigleEtAl-PrognosticsConcurrentDamage-SMC.pdf)
 
-### Models
-The following model is included with the GSAP framework.
+For information on selecting a model of the system, visit the Model Library.
 
-* **[Battery](https://github.com/nasa/GSAP/wiki/Battery-Model)**
+For information on Observers and Predictors, visit the Algorithm Library.
 
-### Adding new Models
-To add new models to the system do the following:
-
-1. Copy EmptyModel.cpp and EmptyModel.h from the templates directory and rename to the name of your model
-2. Follow the instructions inside EmptyModel.cpp to create your model
-
-### Observers
-The following Observer is included with the Prognostics Support Library:
-* **[Unscented Kalman Filter](https://github.com/nasa/GSAP/wiki/Unscented-Kalman-Filter-Observer)**
-
-### Adding new Observers
-To add new observers to the system do the following:
-
-1. Copy EmptyObserver.cpp and EmptyObserver.h from the templates directory and rename to the name of your observer
-2. Follow the instructions inside EmptyObserver.cpp to create your observer
-
-### Predictors
-The following Predictor is included with the Prognostics Support Library:
-* **[Monte Carlo](https://github.com/nasa/GSAP/wiki/Monte-Carlo-Predictor)**
-
-### Adding new Predictors
-To add new observers to the system do the following:
-
-1. Copy EmptyPredictor.cpp and EmptyPredictor.h from the templates directory and rename to the name of your predictor
-2. Follow the instructions inside EmptyObserver.cpp to create your predictor
 
 ## Use
 
