@@ -1,5 +1,5 @@
 ## Description
-Algorithms are utilized by prognosers to perform prognostics of the system.
+Model Based Prognosers utilize Observer and Predictor algorithms to perform prognostics of the system.
 
 ![](https://github.com/nasa/GSAP/blob/master/images/observerpredictor.png)
 
