@@ -2,7 +2,7 @@
 
 [[Getting Started]]
 
-[[Model Library]]
+[[Models]]
 * [[Battery Model]]
 
 [[Prognosers]]
