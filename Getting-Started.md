@@ -43,12 +43,4 @@ This is the configuration file passed to the ProgManager. It identifies where al
 
 For instructions for configuring Prognosers, visit the [Prognosers page](https://github.com/nasa/GSAP/wiki/Prognosers).
 
-### Communicator Configuration Files
-This is for configuring communicators. Individual communicators can have their own
-configuration parameters, which are documented with the communicator. A list of the general
-configuration parameters that would be accepted by any communicator can be seen
-below.
-
-| Parameter | Description |
-| --------- | ----------- |
-| type [Required] | The type of prognoser (ex: recorder) |
+For instructions for configuring Communicators, visit the Communicators page.
