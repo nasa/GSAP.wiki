@@ -13,7 +13,17 @@ The GSAP Communicator Library is shipped with a few standard communicators. Thes
 * **[[Playback Communicator]]**: This communicator is used to playback data from a delimited file
 * **[[Random Communicator]]**: This communicator is used for testing. It sets the value of every sensor to a random number in a range specified by the user.
 
-#### Adding New Communicators
+### Communicator Configuration Files
+This is for configuring communicators. Individual communicators can have their own
+configuration parameters, which are documented with the communicator. A list of the general
+configuration parameters that would be accepted by any communicator can be seen
+below.
+
+| Parameter | Description |
+| --------- | ----------- |
+| type [Required] | The type of prognoser (ex: recorder) |
+
+### Adding New Communicators
 To connect GSAP to your system you may need to create a new communicator. To create a new communicator do the following:
 
 1. Copy EmptyCommunicator.cpp and EmptyCommunicator.h from the templates directory and rename to the name of your communicator
