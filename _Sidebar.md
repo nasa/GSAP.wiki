@@ -5,7 +5,7 @@
 [[Model Library]]
 * [[Battery Model]]
 
-[[Prognosers Library]]
+[[Prognosers]]
 * [[Model Based Prognoser]]
 
 [[Communicators]]
