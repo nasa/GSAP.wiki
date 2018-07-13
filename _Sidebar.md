@@ -14,7 +14,7 @@
 * [[Random Communicator]]
 
 [[Load Estimators]]
-* [[ConstLoadEstimator]]
+* [[Constant Load Estimator]]
 * [[MovingAverageLoadEstimator]]
 
 [[Algorithm Library]]
