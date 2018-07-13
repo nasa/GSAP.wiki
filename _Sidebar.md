@@ -15,7 +15,7 @@
 
 [[Load Estimators]]
 * [[Constant Load Estimator]]
-* [[MovingAverageLoadEstimator]]
+* [[Moving Average Load Estimator]]
 
 [[Algorithm Library]]
 * [[Unscented Kalman Filter]]
