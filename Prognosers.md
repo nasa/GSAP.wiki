@@ -24,7 +24,7 @@ below.
 
 Visit the specific prognoser, model, or algorithm description pages for information on additional configuration parameters.
 
-#### Adding new prognosers
+### Adding new prognosers
 This is done for Prognosers that do not follow the ModelBasedPrognoser class pattern. If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser. In that case you use the ModelBasedPrognoser class and add a new Model.
 
 If you are not using ModelBasedPrognoser class follow the following instructions to create a new Prognoser:
