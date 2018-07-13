@@ -43,4 +43,4 @@ This is the configuration file passed to the ProgManager. It identifies where al
 
 For instructions for configuring Prognosers, visit the [Prognosers page](https://github.com/nasa/GSAP/wiki/Prognosers).
 
-For instructions for configuring Communicators, visit the Communicators page.
+For instructions for configuring Communicators, visit the [Communicators page](https://github.com/nasa/GSAP/wiki/Communicators).
