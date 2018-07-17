@@ -2,7 +2,7 @@
 
 In model-based prognostics, a model of the system is used for both state estimation and prediction. The generality of the framework allows any appropriate observer algorithm and predictor algorithm to be used for a given system. In using a model-based prognoser, the user selects the model, the observer, and the predictor to use, along with configuration parameters specific to the chosen model and algorithms.
 
-![](https://github.com/nasa/GSAP/blob/44510bef7a95941fcbcc18ebb1430182309bc7fe/modelbasedprognoser.png)
+<img src="https://github.com/nasa/GSAP/blob/44510bef7a95941fcbcc18ebb1430182309bc7fe/modelbasedprognoser.png" width="48">
 
 For more details on this approach to prognostics, see the following paper:
 
