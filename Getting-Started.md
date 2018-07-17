@@ -37,12 +37,12 @@ This is the configuration file passed to the ProgManager. It identifies where al
 
 | Parameter  | Description |
 | ---------  | ----------- |
-| Prognosers | A list of the prognoser configuration files to use. A prognoser will be made for each configuration file in the list |
-| Communicators | A list of the communicator configuration files to use. A communicator will be made for each configuration file in the list |
-| CommManager.step_size [optional] | Wait time between iterations of the commmanager in milliseconds |
+| Prognosers | A list of the prognoser configuration files to use. A prognoser will be made for each configuration file in the list. |
+| Communicators | A list of the communicator configuration files to use. A communicator will be made for each configuration file in the list. |
+| CommManager.step_size [optional] | Wait time between iterations of the commanager in milliseconds. |
 
 ### Prognoser Configuration Files
-For instructions for configuring Prognosers, visit the [Prognosers page](https://github.com/nasa/GSAP/wiki/Prognosers).
+For instructions on configuring Prognosers, visit the [Prognosers page](https://github.com/nasa/GSAP/wiki/Prognosers).
 
 ### Communicator Configuration Files
-For instructions for configuring Communicators, visit the [Communicators page](https://github.com/nasa/GSAP/wiki/Communicators).
+For instructions on configuring Communicators, visit the [Communicators page](https://github.com/nasa/GSAP/wiki/Communicators).
