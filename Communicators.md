@@ -19,9 +19,9 @@ configuration parameters, which are documented with the communicator. A list of 
 configuration parameters that would be accepted by any communicator can be seen
 below.
 
-| Parameter | Description |
-| --------- | ----------- |
-| type [Required] | The type of prognoser(recorder) |
+| Parameter | Description | Example |
+| --------- | ----------- | ------- |
+| type [Required] | The type of prognoser | recorder |
 
 ### Adding New Communicators
 To connect GSAP to your system you may need to create a new communicator. To create a new communicator do the following:
