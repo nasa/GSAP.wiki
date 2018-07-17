@@ -14,6 +14,7 @@ For information on Observers and Predictors, visit the [Algorithm Library](https
 
 
 ## Use
+pass
 
 ## Configuration
 The configuration parameters for the model-based prognoser are described below:
