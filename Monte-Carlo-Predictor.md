@@ -1,6 +1,6 @@
 ## Description
 
-The Monte Carlo Predictor implements a Monte Carlo sampling-based prediction algorithm. Given a system model, a specification of process noise variance values and input uncertainty values, a number of samples, and a prediction horizon, the algorithm simulates several realizations of the system model for the given inputs, and computes predicted event times and the trajectories of certain system variables during the prediction horizon. 
+The Monte Carlo Predictor implements a Monte Carlo sampling-based prediction algorithm. Given a system model, process noise variance values and input uncertainty values, a number of samples, and a prediction horizon are specified. The algorithm then simulates several realizations of the system model for the given inputs and computes predicted event times and the trajectories of certain system variables during the prediction horizon. 
 
 ## Use
 
