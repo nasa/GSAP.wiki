@@ -6,7 +6,7 @@ The Particle filter (PF) is a nonlinear Bayesian filtering algorithm. Given a sy
 
 A PF is created by specifying the system model to use, process noise variance vector values, sensor noise variance vector values, and the number of particles. Once instantiated, it must be initialized using the current time, the initial state, and the initial inputs.
 
-Once initialized, the PF may be used. The step function updates the state estimate of the PF with the current time, the current system inputs, and the current measured system outputs. The current state estimate can be obtained using the getStateEstimate member function.
+Some helpful functions are the step function and getStateEstimate member function. The step function updates the state estimate of the PF with the current time, the current system inputs, and the current measured system outputs. The getStateEstimate member function delivers the current state estimate.
 
 ## Configuration
 
