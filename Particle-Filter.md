@@ -1,6 +1,6 @@
 ## Description
 
-The Particle filter (PF) is a nonlinear Bayesian filtering algorithm. Given a system model, along with measured input and output data, the PF estimates the internal system state.
+The Particle filter (PF) is a Bayesian filtering algorithm for nonlinear dynamic systems. Given a system model, along with measured input and output data, the PF estimates the internal system state.
 
 ## Use
 
