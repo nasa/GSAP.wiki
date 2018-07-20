@@ -2,7 +2,7 @@
 
 The Particle filter (PF) is a Bayesian filtering algorithm for nonlinear dynamic systems. Given a system model, along with measured input and output data, the PF estimates the internal system state.
 
-The Particle filter algorithm involves importance sampling in which a set of particles, each with corresponding weights, are selected. As the discrete time step increases, degeneracy is a problem that occurs in which fewer number of particles with significant weights begin to dominate other particles with smaller weights. This can be resolved by resampling a new set of N particles.
+The Particle filter algorithm implements importance sampling in which a set of particles, each with corresponding weights, are selected. As the discrete time step increases, degeneracy, the domination of fewer number of particles with significant weights over other particles with smaller weights occurs. This problem can be resolved by resampling a new set of N particles.
 
 ## Use
 
