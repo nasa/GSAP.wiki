@@ -1,7 +1,7 @@
 ## Description
 Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. The [ModelBasedPrognoser class](https://github.com/nasa/GSAP/wiki/Model-Based-Prognoser) uses the models to perform prognostics.
 
-![](https://github.com/nasa/GSAP/blob/4890d85e85105fcd1dc8755aa8192bd604b13e4f/images/observerpredictor.png)
+![](https://github.com/nasa/GSAP/blob/33d3ca077f1d5057b82980c8618df9802c09d600/images/observerpredictor.png)
 
 [comment]: # (CT: DESCRIPTION NEEDED)
 So far, the GSAP Model Library consists of the Battery Model. Click on the model for more information.
