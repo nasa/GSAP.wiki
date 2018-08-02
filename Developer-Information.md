@@ -15,7 +15,7 @@ The GSAP framework embodies the core functionality for running and initiating Pr
 ### Support Library
 The support library is a collection of tools designed to support Prognosers, Communicators, and the Prognostics Framework. Some examples of such tools are the logger, statistics tools, filters, configuration management tools, etc.
 
-# Logging 
+## Logging 
 ThreadSafeLog contains a singleton class for logging messages for debugging. This should be used heavily throughout GSAP. Create a reference to the singleton logger object using the following line:
 1. Log & logger = Log::Instance();
 
@@ -41,4 +41,4 @@ If verbosity is set to INFO, only the second line will be written. If verbosity 
 
 NOTE: DO NOT use setVerbosity inside any Framework or Support files. This should only be done by the end user in their main file.
 
-# Troubleshooting
+## Troubleshooting
