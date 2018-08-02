@@ -34,6 +34,6 @@ system without any software changes.
 
 GSAP was created by the [NASA Ames Research Center Diagnostics and Prognostics Group](https://ti.arc.nasa.gov/tech/dash/groups/diagnostics-and-prognostics/) 
 
-## The Wiki
-This wiki aims to provide complete documentation and examples of how to use GSAP. This wiki is still very much a work in progress. If there is a section that you feel needs work, please open an issue describing what you would like to see.
+## Goal of Wiki and GSAP
+This wiki aims to provide complete documentation and examples of how to implement GSAP. The ultimate goal of GSAP is to create a consistent and compatible framework that the user can easily incorporate to perform Prognostics.
 
