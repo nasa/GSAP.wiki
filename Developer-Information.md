@@ -10,7 +10,7 @@
 GSAP consists of the framework and support library, each described below.
 
 ### Framework
-The framework contains the core functionality for running GSAP, including the logic used to run initiate and run prognostics. There are also a few prognosers and communicators that are distributed with GSAP, these are considered part of the Framework.
+The GSAP framework embodies the core functionality for running and initiating Prognostics. It is deployed by the creation of Models, Prognosers, and Communicators.
 
 ### Support Library
 The support library is a collection of tools to support prognosers, communicators, and the framework. This includes things such as the logger, statistics tools, filters, configuration management tools, etc.
