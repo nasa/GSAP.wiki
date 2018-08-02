@@ -13,7 +13,7 @@ GSAP consists of the framework and support library, each described below.
 The GSAP framework embodies the core functionality for running and initiating Prognostics. It is deployed by the creation of Models, Prognosers, and Communicators.
 
 ### Support Library
-The support library is a collection of tools to support prognosers, communicators, and the framework. This includes things such as the logger, statistics tools, filters, configuration management tools, etc.
+The support library is a collection of tools designed to support Prognosers, Communicators, and the Prognostics Framework. Some examples of such tools are the logger, statistics tools, filters, configuration management tools, etc.
 
 # Logging 
 ThreadSafeLog contains a singleton class for logging messages for debugging. This should be used heavily throughout GSAP. Create a reference to the singleton logger object using the following line:
