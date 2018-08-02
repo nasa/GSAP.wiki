@@ -9,6 +9,8 @@
 ## Components
 GSAP consists of the framework and support library, each described below.
 
+![gsap layers](https://github.com/nasa/GSAP/blob/master/images/Layers.png)
+
 ### Framework
 The GSAP framework embodies the core functionality for running and initiating Prognostics. It is deployed by the creation of Models, Prognosers, and Communicators.
 
