@@ -1,13 +1,13 @@
-# Development Focuses
-1. **Usability**: GSAP should be very easy to use. MORE
+## Development Focuses
+1. **Usability**: GSAP should be user friendly and easily adaptable to the user's system of interest.
 2. **Compatibility**: GSAP should be compatible across many OSs (Windows, Mac,
-   Linux)
+   Linux).
 3. **Consistency**: GSAP should be as consistent as possible with standards, naming schemes, etc.
 4. **Extendability**: GSAP should be designed to be modular, supporting the extension to include additional tools, configurations, and features
 5. **Scalability**: GSAP should be designed to be scalable, capable of running with many prognosers and communicators, and large amounts of data.
 
 ## Components
-GSAP itself consists of the framework, and support library, described below.
+GSAP consists of the framework and support library, each described below.
 
 ### Framework
 The framework contains the core functionality for running GSAP, including the logic used to run initiate and run prognostics. There are also a few prognosers and communicators that are distributed with GSAP, these are considered part of the Framework.
