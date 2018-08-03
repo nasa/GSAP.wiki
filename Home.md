@@ -10,10 +10,10 @@ The GSAP framework is used through the creation of communicators, prognosers, or
 models (the deployment layer). The elements of the deployment layer plug into
 the framework and use the tools of the support layer. 
 
-* [Models:](https://github.com/nasa/GSAP/wiki/Models)
+* [**Models:**](https://github.com/nasa/GSAP/wiki/Models)
   Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. 
 
-* **Prognosers**:
+* [**Prognosers**:](https://github.com/nasa/GSAP/wiki/Prognosers)
   Prognosers, the core of the GSAP system, contain the fundamental logic for performing prognostics. Prognosers take in live sensor data, configuration and future loading parameters, and output state estimation and prognostic results.
 
 * **Communicators**:
