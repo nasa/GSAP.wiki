@@ -6,6 +6,7 @@ The Random Communicator is used for testing.
 
 ## Configuration
 This class will look for the following optional configuration parameters:
+
 |   Parameter   | Description |
 |   ---------   | ----------- |
 | step [Optional] | The minimum step between adjacent random numbers |
