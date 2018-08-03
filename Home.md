@@ -25,7 +25,7 @@ results, an automated report generator, or a client that connects into a network
 messaging system. 
 
 
-Each of these components is configured through the use of configuration files.
+Each of these components is created by using configuration files.
 This allows for GSAP to be deployed to a new configuration or
 system without any software changes.
 
