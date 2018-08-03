@@ -14,7 +14,9 @@ The GSAP Communicator Library is shipped with a few standard communicators that 
 * **[[Random Communicator]]**: This communicator is used for testing. It sets the value of every sensor to a random number in a range specified by the user.
 
 ### Communicator Configuration Files
-Individual communicators can have their own configuration parameters, which are documented with the specific communicator. A list of general configuration parameters that would be accepted by any communicator can be seen below.
+Individual communicators can have their own configuration parameters, which are documented with the specific communicator. 
+
+General configuration parameters that would be accepted by any communicator:
 
 | Parameter | Description | Example |
 | --------- | ----------- | ------- |
