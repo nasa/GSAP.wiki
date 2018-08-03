@@ -18,11 +18,11 @@ the framework and use the tools of the support layer.
 
 * **Communicators**:
   Communicators are used to communicate data with the outside world. These
-function as interfaces with various data sources and sinks. Some examples could
+function as interfaces with various data sources and sinks by receiving data which will
+be used by prognosers or communicate the results with operators. Some examples could
 be a playback agent that reads from a file, a GUI for displaying prognostic
 results, an automated report generator, or a client that connects into a network
-messaging system. These systems can receive data which will
-be used by prognosers or communicate the results with operators.
+messaging system. 
 
 
 Each of these components is configured through the use of configuration files.
