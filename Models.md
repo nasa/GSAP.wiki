@@ -4,7 +4,7 @@ Models are utilized to represent the behavior of a component. Prognostics is com
 ![](https://github.com/nasa/GSAP/blob/33d3ca077f1d5057b82980c8618df9802c09d600/images/observerpredictor.png)
 
 [comment]: # (CT: DESCRIPTION NEEDED)
-So far, the GSAP Model Library consists of the Battery Model. Click on the model for more information.
+So far, the GSAP contains the Battery Model. Click on the model for more information.
 
 * **[[Battery Model]]** 
 
