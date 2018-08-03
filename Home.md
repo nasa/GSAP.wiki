@@ -16,7 +16,7 @@ the framework and use the tools of the support layer.
 * [**Prognosers**:](https://github.com/nasa/GSAP/wiki/Prognosers)
   Prognosers, the core of the GSAP system, contain the fundamental logic for performing prognostics. Prognosers take in live sensor data, configuration and future loading parameters, and output state estimation and prognostic results.
 
-* **Communicators**:
+* [**Communicators**:](https://github.com/nasa/GSAP/wiki/Communicators)
   Communicators are used to communicate data with the outside world. These
 function as interfaces with various data sources and sinks by receiving data which will
 be used by prognosers or communicate the results with operators. 
