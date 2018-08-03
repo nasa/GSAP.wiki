@@ -4,11 +4,13 @@ applying prognostics. It makes applying prognostics more efficient by implementi
 of the common elements across prognostic applications. The standard interface of the GSAP framework
 enables adaptability of prognostic algorithms and models to systems of interest.
 
-![gsap layers](https://github.com/nasa/GSAP/blob/master/images/Layers.png)
+![](https://github.com/nasa/GSAP/blob/master/images/gsapflowchart.png)
 
 The GSAP framework is used through the creation of communicators, prognosers, or
 models (the deployment layer). The elements of the deployment layer plug into
 the framework and use the tools of the support layer. 
+
+![gsap layers](https://github.com/nasa/GSAP/blob/master/images/Layers.png)
 
 * [**Models:**](https://github.com/nasa/GSAP/wiki/Models)
   Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. 
@@ -25,8 +27,6 @@ be used by prognosers or communicate the results with operators.
 Each of these components is created by using configuration files.
 This allows for GSAP to be deployed to a new configuration or
 system without any software changes.
-
-![](https://github.com/nasa/GSAP/blob/master/images/gsapflowchart.png)
 
 GSAP was created by the [NASA Ames Research Center Diagnostics and Prognostics Group](https://ti.arc.nasa.gov/tech/dash/groups/diagnostics-and-prognostics/).
 
