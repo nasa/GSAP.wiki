@@ -8,7 +8,7 @@ be used by prognosers or communicate the results with operators.
 
 ![](https://github.com/nasa/GSAP/blob/master/images/gsapflowchart.png)
 
-The GSAP Communicator Library is shipped with a few standard communicators. These are listed below. Click on the communicator name for more information.
+The GSAP Communicator Library is shipped with a few standard communicators that are listed below. Click on the communicator name for more information.
 * **[[Recorder Communicator]]**: This communicator is used to record information to a comma-separated file.
 * **[[Playback Communicator]]**: This communicator is used to playback data from a delimited file.
 * **[[Random Communicator]]**: This communicator is used for testing. It sets the value of every sensor to a random number in a range specified by the user.
