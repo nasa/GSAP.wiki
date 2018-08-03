@@ -26,7 +26,7 @@ messaging system.
 
 
 Each of these components is configured through the use of configuration files.
-This allows for a GSAP deployment to be configured to a new configuration or
+This allows for GSAP to be deployed to a new configuration or
 system without any software changes.
 
 ![](https://github.com/nasa/GSAP/blob/master/images/gsapflowchart.png)
