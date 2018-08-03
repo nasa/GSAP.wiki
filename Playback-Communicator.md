@@ -5,6 +5,8 @@ This communicator is used to read data from a delimited (csv) file. The file mus
 The Playback Communicator class plays back input data from a csv file.
 
 ## Parameters
+This class will look for the following optional configuration parameters:
+
 | Parameter | Description |
 | --------- | ----------- |
 | file [Optional] | The file to be used for playback |
