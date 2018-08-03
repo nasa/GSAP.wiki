@@ -8,8 +8,7 @@ enables adaptability of prognostic algorithms and models to systems of interest.
 
 The GSAP framework is used through the creation of communicators, prognosers, or
 models (the deployment layer). The elements of the deployment layer plug into
-the framework and use the tools of the support layer. These elements are
-Models, Prognosers, and Communicators:
+the framework and use the tools of the support layer. 
 
 * **Models**:
   Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. The ModelBasedPrognoser class then uses these models to perform prognostics.
