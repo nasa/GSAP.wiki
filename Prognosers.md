@@ -28,7 +28,7 @@ Visit the specific prognoser, model, or algorithm description pages for informat
 ### Adding new prognosers
 New Prognosers will be added when the Prognosers do not follow the ModelBasedPrognoser class pattern. 
 
-Note: If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser, but you will need to create a model that will be used by the ModelBasedPrognoser class. 
+**Note:** If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser, but you will need to create a model that will be used by the ModelBasedPrognoser class. 
 
 If you are not using ModelBasedPrognoser class, follow the following instructions to create a new Prognoser:
 
