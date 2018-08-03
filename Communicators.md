@@ -1,7 +1,7 @@
 ## Description
 Communicators are used to communicate data with the outside world. These
-function as interfaces with various data sources and sinks. These systems can receive data which will
-be used by prognosers or communicate the results with operators.
+function as interfaces with various data sources and sinks by receiving data which will
+be used by prognosers or communicating the results with operators.
 
 Some examples could be a playback agent that reads from a file, a GUI for displaying prognostic
 results, an automated report generator, or a client that connects into a network
