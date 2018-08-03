@@ -7,6 +7,8 @@ A header line is written to the top of the file, which is written in the followi
 Timestamp includes the current date and time. Data in is the input data keys from the communicators. Prognostic Results are the outputs of the prognosers.
 
 ## Parameters
+This class will look for the following optional configuration parameters:
+
 | Parameter | Description |
 | --------- | ----------- |
 | saveFile [Optional] | The file to be recorded to |
