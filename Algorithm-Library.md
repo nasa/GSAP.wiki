@@ -1,5 +1,5 @@
 ## Description
-Model Based Prognosers utilize Observer and Predictor algorithms to perform prognostics of the system.
+Model Based Prognosers utilize Observer and Predictor algorithms to perform Prognostics of the system.
 
 ![](https://github.com/nasa/GSAP/blob/33d3ca077f1d5057b82980c8618df9802c09d600/images/observerpredictor.png)
 
