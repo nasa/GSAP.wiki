@@ -26,9 +26,9 @@ General configuration parameters that would be accepted by any prognoser:
 Visit the specific prognoser, model, or algorithm description pages for information on additional configuration parameters.
 
 ### Adding new prognosers
-This is done for Prognosers that do not follow the ModelBasedPrognoser class pattern. If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser. In that case you use the ModelBasedPrognoser class and add a new Model.
+New Prognosers will be added when the Prognosers do not follow the ModelBasedPrognoser class pattern. If you are using the ModelBasedPrognoser class pattern, you do not need to create a new Prognoser, but you will need to create a model that will be used by the ModelBasedPrognoser class. 
 
-If you are not using ModelBasedPrognoser class follow the following instructions to create a new Prognoser:
+If you are not using ModelBasedPrognoser class, follow the following instructions to create a new Prognoser:
 
 1. Copy EmptyPrognoser.cpp and EmptyPrognoser.h from the templates directory and rename to the name of your prognoser
 2. Follow the instructions inside EmptyPrognoser.cpp to create your prognoser
