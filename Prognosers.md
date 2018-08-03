@@ -1,7 +1,7 @@
 ## Description
-Prognosers, the core of the GSAP system, contain the fundamental logic for performing prognostics. A new prognoser is created to support a new method for performing prognostics. 
+Prognosers, the core of the GSAP system, contain the fundamental logic for performing prognostics. Prognosers take in live sensor data, configuration and future loading parameters, and output state estimation and prognostic results.
 
-Many prognostics systems follow a common model-based structure. Those systems do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class. 
+A new prognoser is created to support a new method for performing prognostics. However, many prognostics systems that do follow a common model-based structure, do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class. 
 
 ![](https://github.com/nasa/GSAP/blob/master/images/prognoserfunction.png)
 
