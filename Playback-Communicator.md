@@ -1,7 +1,8 @@
 ## Description
-This communicator is used to read data from a delimited file. The file must include a header row with the names of each value.
+This communicator is used to read data from a delimited (csv) file. The file must include a header row with the names of each value.
 
 ## Use
+The Playback Communicator class plays back input data from a csv file.
 
 ## Parameters
 | Parameter | Description |
