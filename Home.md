@@ -11,7 +11,7 @@ models (the deployment layer). The elements of the deployment layer plug into
 the framework and use the tools of the support layer. 
 
 * **Models**:
-  Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. The ModelBasedPrognoser class then uses these models to perform prognostics.
+  Models are utilized to represent the behavior of a component. Prognostics is commonly performed by using a model that describes both the healthy and damaged behavior of the components. 
 
 * **Prognosers**:
   Prognosers, the core of the GSAP system, contain the fundamental logic for performing prognostics. Prognosers take in live sensor data, configuration and future loading parameters, and output state estimation and prognostic results.
@@ -19,10 +19,7 @@ the framework and use the tools of the support layer.
 * **Communicators**:
   Communicators are used to communicate data with the outside world. These
 function as interfaces with various data sources and sinks by receiving data which will
-be used by prognosers or communicate the results with operators. Some examples could
-be a playback agent that reads from a file, a GUI for displaying prognostic
-results, an automated report generator, or a client that connects into a network
-messaging system. 
+be used by prognosers or communicate the results with operators. 
 
 
 Each of these components is created by using configuration files.
