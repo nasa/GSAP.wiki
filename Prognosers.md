@@ -10,7 +10,7 @@ The GSAP Prognoser Library is shipped with one standard prognoser that is listed
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
 ### Prognoser Configuration Files
-Individual prognosers can have their own configuration parameters, which are documented with the specific prognoser. 
+Individual prognosers can have their own configuration parameters, which are documented with each specific prognoser. 
 
 General configuration parameters that would be accepted by any prognoser:
 
