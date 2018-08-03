@@ -5,7 +5,7 @@ A new prognoser is created to support a new method for performing prognostics. H
 
 ![](https://github.com/nasa/GSAP/blob/master/images/prognoserfunction.png)
 
-The GSAP Prognoser Library is shipped with one standard prognoser that is listed below. Click on the prognoser name for more information.
+GSAP is shipped with one standard prognoser that is listed below. Click on the prognoser name for more information.
 
 * **[[Model Based Prognoser]]** This prognoser is used to conduct model-based prognostics. 
 
