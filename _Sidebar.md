@@ -22,5 +22,4 @@
 * [[Particle Filter]]
 * [[Monte Carlo Predictor]]
 
-**Examples**
-* [[Developer Information]]
+[[Developer Information]]
