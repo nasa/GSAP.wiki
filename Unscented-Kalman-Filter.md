@@ -4,6 +4,8 @@ The Unscented Kalman filter (UKF) is a Bayesian filtering algorithm for nonlinea
 
 The UKF is an improvement over the Extended Kalman Filter (EKF), especially when the system is highly nonlinear. While the EKF is accurate only to the first order Taylor series expansion for linear approximation of a nonlinear system, UKF is accurate to the third order.  It accomplishes this by selecting sample points with corresponding weights that represent the true mean and covariance.
 
+For optional review on Kalman Filters, [click here](https://medium.com/swlh/the-beauty-and-the-kalman-filter-397143589985).
+
 ## Use
 
 A UKF is created by specifying the system model to use, the process noise covariance matrix values, and the sensor noise covariance matrix values. Once instantiated, it must be initialized using the current time, the initial state, and the initial inputs.
