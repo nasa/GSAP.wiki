@@ -44,3 +44,4 @@ If verbosity is set to INFO, only the second line will be written. If verbosity 
 NOTE: DO NOT use setVerbosity inside any Framework or Support files. This should only be done by the end user in their main file.
 
 ## Things to Keep in Mind
+**Compiling:** [CMake](https://cmake.org/runningcmake/) will be used in the first steps to generate makefiles and compile Framework and Support Libraries.
