@@ -11,7 +11,7 @@ This page introduces the features of GSAP to new users and provides guidance on 
 2. Compile to create Framework and Support Libraries, along with the example and unit test executables.
 ### Compiling Your Application
 3. Compile the Framework and Support Libraries with your main function (see examples/progMain.cpp for an example), and any additional prognosers, communicators, models, observers, or predictors. 
-*Note:** The main function must register any new prognosers, communicators, models, observers, or predictors with the relevant factory, and identify the primary configuration file. See [Configuring](#configuring) below for further instructions.
+**Note:** The main function must register any new prognosers, communicators, models, observers, or predictors with the relevant factory, and identify the primary configuration file. See [Configuring](#configuring) below for further instructions.
 
 If unfamiliar with running CMake, [click here](https://cmake.org/runningcmake/) for help.
 
