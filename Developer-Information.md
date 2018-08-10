@@ -43,4 +43,4 @@ If verbosity is set to INFO, only the second line will be written. If verbosity 
 
 NOTE: DO NOT use setVerbosity inside any Framework or Support files. This should only be done by the end user in their main file.
 
-## Troubleshooting
+## Things to Keep in Mind
