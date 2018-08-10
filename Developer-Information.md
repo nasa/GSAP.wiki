@@ -45,3 +45,7 @@ NOTE: DO NOT use setVerbosity inside any Framework or Support files. This should
 
 ## Things to Keep in Mind
 **Compiling:** [CMake](https://cmake.org/runningcmake/) will be used in the first steps to generate makefiles and compile Framework and Support Libraries.
+
+**Prognosers:** 
+1. Prognostic systems that do not follow a model-based structure: a new prognoser is created to support a new method for performing prognostics.
+2. Prognostic systems that do follow a model-based structure: do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class.
