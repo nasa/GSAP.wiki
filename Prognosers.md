@@ -16,12 +16,12 @@ General configuration parameters that would be accepted by any prognoser:
 
 | Parameter | Description |
 | --------- | ----------- |
-| type [Required] | The type of prognoser (ex: modelBasedPrognoser) |
-| name [Required] | The name of the component being prognosed (ex: battery1) |
-| id [Required]   | A unique identifier for the piece of hardware being prognosed (ex: Serial Number) |
-| inTags [Required] | A list of tags expected from communicators in format local_name : global_name (e.g., inTags: voltage:volts, power:pwr, temperature:temp) |
-| histPath [Optional] | A path for the history files |
-| resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one |
+| type [Required] | The type of prognoser (ex: modelBasedPrognoser). |
+| name [Required] | The name of the component being prognosed (ex: battery1). |
+| id [Required]   | A unique identifier for the piece of hardware being prognosed (ex: Serial Number). |
+| inTags [Required] | A list of tags expected from communicators in format local_name : global_name (e.g., inTags: voltage:volts, power:pwr, temperature:temp). |
+| histPath [Optional] | A path for the history files. |
+| resetHist [Optional] | A flag to reset the recorded history for the component. Will archive the current history file and start a new one.|
 
 Visit the specific prognoser, model, or algorithm description pages for information on additional configuration parameters.
 
