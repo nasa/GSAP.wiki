@@ -1,6 +1,6 @@
 ## What is GSAP?
 The Generic Software Architecture for Prognostics (GSAP) is a framework for
-applying prognostics. It makes applying Prognostics more efficient by implementing many
+applying Prognostics. It makes applying Prognostics more efficient by implementing many
 of the common elements across prognostic applications. The standard interface of the GSAP framework
 enables adaptability of prognostic algorithms and models to systems of interest.
 
@@ -29,6 +29,9 @@ This allows for GSAP to be deployed to a new configuration or
 system without any software changes.
 
 GSAP was created by the [NASA Ames Research Center Diagnostics and Prognostics Group](https://ti.arc.nasa.gov/tech/dash/groups/diagnostics-and-prognostics/).
+
+## What is Prognostics?
+
 
 ## Goal of Wiki and GSAP
 This wiki aims to provide complete documentation and examples of how to implement GSAP. The ultimate goal of GSAP is to create a consistent and compatible framework that the user can easily incorporate into their desired system to perform Prognostics.
