@@ -1,4 +1,4 @@
-## Development Intentions
+## Development Goals
 1. **Usability**: GSAP should be user friendly and easily adaptable to the user's system of interest.
 2. **Compatibility**: GSAP should be compatible across many OSs (Windows, Mac,
    Linux).
