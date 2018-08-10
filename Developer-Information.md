@@ -52,3 +52,4 @@ NOTE: DO NOT use setVerbosity inside any Framework or Support files. This should
 
 **Communicators:** GSAP comes with the three standard communicators: playback, recorder, and random, but new communicators may be added to adapt GSAP to the system of interest.
 
+**Observer and Predictor Algorithms:** The same system model serves as the framework for which the chosen Observer and Predictor algorithms are applied.
