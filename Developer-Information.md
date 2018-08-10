@@ -11,6 +11,12 @@ GSAP consists of the framework and support library, each described below.
 
 ![gsap layers](https://github.com/nasa/GSAP/blob/master/images/Layers.png)
 
+### Framework
+The GSAP framework embodies the core functionality for running and initiating Prognostics. It is deployed by the creation of Models, Prognosers, and Communicators.
+
+### Support Library
+The support library is a collection of tools designed to support Prognosers, Communicators, and the Prognostics Framework. Some examples of such tools are the logger, statistics tools, filters, configuration management tools, etc.
+
 ## Things to Keep in Mind
 **Compiling:** [CMake](https://cmake.org/runningcmake/) will be used in the first steps to generate makefiles and compile Framework and Support Libraries.
 
@@ -21,13 +27,6 @@ GSAP consists of the framework and support library, each described below.
 **Communicators:** GSAP comes with the three standard communicators: playback, recorder, and random, but new communicators may be added to adapt GSAP to the system of interest.
 
 **Observer and Predictor Algorithms:** The same system model serves as the framework for which the chosen Observer and Predictor algorithms are applied.
-
-
-### Framework
-The GSAP framework embodies the core functionality for running and initiating Prognostics. It is deployed by the creation of Models, Prognosers, and Communicators.
-
-### Support Library
-The support library is a collection of tools designed to support Prognosers, Communicators, and the Prognostics Framework. Some examples of such tools are the logger, statistics tools, filters, configuration management tools, etc.
 
 ## Logging 
 ThreadSafeLog contains a singleton class for logging messages for debugging. This should be used heavily throughout GSAP. Create a reference to the singleton logger object using the following line:
