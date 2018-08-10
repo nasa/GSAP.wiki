@@ -11,6 +11,18 @@ GSAP consists of the framework and support library, each described below.
 
 ![gsap layers](https://github.com/nasa/GSAP/blob/master/images/Layers.png)
 
+## Things to Keep in Mind
+**Compiling:** [CMake](https://cmake.org/runningcmake/) will be used in the first steps to generate makefiles and compile Framework and Support Libraries.
+
+**Prognosers:** 
+1. Prognostic systems that do not follow a model-based structure: a new prognoser is created to support a new method for performing prognostics.
+2. Prognostic systems that do follow a model-based structure: do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class.
+
+**Communicators:** GSAP comes with the three standard communicators: playback, recorder, and random, but new communicators may be added to adapt GSAP to the system of interest.
+
+**Observer and Predictor Algorithms:** The same system model serves as the framework for which the chosen Observer and Predictor algorithms are applied.
+
+
 ### Framework
 The GSAP framework embodies the core functionality for running and initiating Prognostics. It is deployed by the creation of Models, Prognosers, and Communicators.
 
@@ -42,14 +54,3 @@ The verbosity can be set anywhere using logger.setVerbosity(). All messages of t
 If verbosity is set to INFO, only the second line will be written. If verbosity is set to ERROR, nothing will be written. Finally, if verbosity is set to TRACE, both lines will be written.
 
 NOTE: DO NOT use setVerbosity inside any Framework or Support files. This should only be done by the end user in their main file.
-
-## Things to Keep in Mind
-**Compiling:** [CMake](https://cmake.org/runningcmake/) will be used in the first steps to generate makefiles and compile Framework and Support Libraries.
-
-**Prognosers:** 
-1. Prognostic systems that do not follow a model-based structure: a new prognoser is created to support a new method for performing prognostics.
-2. Prognostic systems that do follow a model-based structure: do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class.
-
-**Communicators:** GSAP comes with the three standard communicators: playback, recorder, and random, but new communicators may be added to adapt GSAP to the system of interest.
-
-**Observer and Predictor Algorithms:** The same system model serves as the framework for which the chosen Observer and Predictor algorithms are applied.
