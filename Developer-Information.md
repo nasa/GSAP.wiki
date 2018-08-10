@@ -20,6 +20,8 @@ The support library is a collection of tools designed to support Prognosers, Com
 ## Things to Keep in Mind
 **Compiling:** [CMake](https://cmake.org/runningcmake/) will be used in the first steps to generate makefiles and compile Framework and Support Libraries.
 
+**Running a GSAP Deployment:** This requires an entry point that essentially points the Prognostic Manager to the relevant primary configuration file. Visit example/progMain.cpp as an example.
+
 **Prognosers:** 
 1. Prognostic systems that do not follow a model-based structure: a new prognoser is created to support a new method for performing Prognostics.
 2. Prognostic systems that do follow a model-based structure: do not require the creation of a new prognoser, only the creation of a new model that will be used by the ModelBasedPrognoser class.
